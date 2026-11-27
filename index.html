@@ -1,56 +1,939 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="index, follow">
-  <title>통합중고가전센터</title>
-  <meta name="description" content="통합중고가전센터 공식 홈페이지. 냉장고, 세탁기, 건조기, 에어컨, TV 등 중고가전 매입과 지역별 가전제품 정리 정보를 안내합니다.">
-  <link rel="canonical" href="https://nazsxc367958-arch.github.io/">
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #101923;
-      color: #f5f7fa;
-      font-family: Arial, sans-serif;
-      text-align: center;
-    }
-    main {
-      max-width: 720px;
-      padding: 30px 22px;
-    }
-    h1 {
-      color: #80d8ff;
-      font-size: 32px;
-    }
-    p {
-      line-height: 1.9;
-      color: #d5dce5;
-    }
-    a {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 13px 24px;
-      border-radius: 9px;
-      background: #1676c9;
-      color: white;
-      text-decoration: none;
-      font-weight: bold;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>통합중고가전센터</title>
+<meta name="description" content="통합중고가전센터 공식 홈페이지. 냉장고 세탁기 건조기 에어컨 TV 전문 상담, 이사 및 신제품 교체 가전 일괄정리.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#183346">
+<link rel="canonical" href="https://nazsxc367958-arch.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="통합중고가전센터">
+<meta property="og:title" content="통합중고가전센터">
+<meta property="og:description" content="중고가전 전문 상담, 이사 및 신제품 교체 가전 일괄정리와 지역별 무료견적 안내.">
+<meta property="og:url" content="https://nazsxc367958-arch.github.io/">
+<meta property="og:image" content="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/file_0000000038d08209a33c733449145af0.png">
+<meta property="og:image:alt" content="통합중고가전센터 가전제품 안내 이미지">
+
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"Organization",
+"@id":"https://nazsxc367958-arch.github.io/#organization",
+"name":"통합중고가전센터",
+"legalName":"에버코리아",
+"url":"https://nazsxc367958-arch.github.io/",
+"telephone":"+82-10-8877-5951",
+"taxID":"403-46-00681",
+"description":"가정용 중고가전 전문 상담 및 지역별 방문견적, 이사와 신제품 교체 가전 일괄정리",
+"image":"https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/file_0000000038d08209a33c733449145af0.png",
+"sameAs":[
+"https://m.blog.naver.com/kimsuyoung0118",
+"https://naver.me/GtYTKGOO",
+"https://www.instagram.com/technician_kim_pro_82/",
+"https://www.youtube.com/channel/UCo3Bu9YAJvMjAS2i_94Z3fQ"
+]
+}
+</script>
+
+<style>
+:root{
+--bg:#203b4e;
+--deep:#122b3c;
+--panel:#29495e;
+--panel2:#34566b;
+--gold:#f0d6a0;
+--text:#ffffff;
+--muted:#e1eaf0;
+--line:#658092;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+background:var(--bg);
+color:var(--text);
+font-family:"Noto Sans KR","Malgun Gothic",sans-serif;
+line-height:1.85;
+word-break:keep-all;
+overflow-wrap:anywhere;
+}
+a{color:inherit}
+img{display:block;max-width:100%}
+.hero{
+padding:14px 14px 0;
+background:var(--deep);
+}
+.hero-frame{
+position:relative;
+isolation:isolate;
+max-width:780px;
+min-height:460px;
+margin:auto;
+border:1px solid #8b9da7;
+border-radius:19px;
+overflow:hidden;
+background:var(--panel);
+}
+.hero-frame img{
+width:100%;
+height:auto;
+min-height:460px;
+object-fit:cover;
+}
+.hero-frame:after{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(180deg,rgba(8,25,39,.9),rgba(8,25,39,.48) 30%,transparent 55%,rgba(8,25,39,.2) 68%,rgba(8,25,39,.9));
+z-index:0;
+pointer-events:none;
+}
+.hero-copy{
+position:absolute;
+z-index:1;
+top:6%;
+left:0;
+right:0;
+padding:14px;
+text-align:center;
+}
+.hero-label{
+display:block;
+color:var(--gold);
+font-size:12px;
+letter-spacing:.18em;
+font-weight:800;
+margin-bottom:17px;
+}
+h1{
+margin:0;
+font-size:clamp(30px,8.3vw,55px);
+line-height:1.4;
+font-weight:900;
+letter-spacing:-.065em;
+color:#fff;
+text-shadow:0 3px 12px #000;
+}
+.hero-rule{
+width:65px;
+height:3px;
+margin:17px auto;
+background:var(--gold);
+}
+.hero-copy p{
+font-size:clamp(15px,4.2vw,24px);
+font-weight:800;
+color:#fff2d3;
+margin:0;
+}
+.hero-bottom{
+position:absolute;
+z-index:1;
+bottom:5%;
+left:0;
+right:0;
+padding:14px;
+text-align:center;
+font-size:clamp(20px,5.4vw,34px);
+font-weight:900;
+line-height:1.55;
+text-shadow:0 2px 8px #000;
+}
+.hero-bottom span{
+display:block;
+color:var(--gold);
+font-size:.7em;
+margin-top:9px;
+}
+.estimate{
+padding:23px 14px 29px;
+background:var(--deep);
+border-bottom:1px solid var(--line);
+}
+.estimate a{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:12px;
+width:100%;
+max-width:540px;
+min-height:68px;
+margin:auto;
+padding:14px 16px;
+background:#fee500;
+color:#191919;
+border:1px solid #e5cd00;
+border-radius:13px;
+text-decoration:none;
+font-size:24px;
+font-weight:900;
+box-shadow:0 5px 0 #b9a500;
+}
+.estimate svg{
+width:30px;
+height:30px;
+flex-shrink:0;
+}
+.wrap{
+width:100%;
+max-width:1050px;
+margin:auto;
+padding:0 20px;
+}
+main{padding:35px 0 45px}
+.panel{
+background:var(--panel);
+border:1px solid var(--line);
+border-radius:15px;
+padding:28px 24px;
+margin:0 0 24px;
+min-width:0;
+}
+.intro{border-top:3px solid var(--gold)}
+.eyebrow{
+font-size:12px;
+letter-spacing:.15em;
+color:var(--gold);
+font-weight:800;
+margin:0 0 12px;
+}
+h2{
+font-size:clamp(26px,6.4vw,38px);
+line-height:1.5;
+letter-spacing:-.045em;
+color:var(--gold);
+margin:0 0 22px;
+}
+h3{
+font-size:21px;
+line-height:1.5;
+color:var(--gold);
+margin:0 0 12px;
+}
+p{
+font-size:16px;
+color:var(--muted);
+margin:0 0 19px;
+}
+p:last-child{margin-bottom:0}
+strong{color:#fff}
+.highlight{
+background:var(--deep);
+border-left:3px solid var(--gold);
+border-radius:0 10px 10px 0;
+padding:20px 16px;
+margin:20px 0;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:14px;
+}
+.item{
+background:var(--panel2);
+border:1px solid var(--line);
+border-radius:12px;
+padding:21px 17px;
+min-width:0;
+}
+.item p{font-size:15px}
+.number{
+display:block;
+color:var(--gold);
+font-size:26px;
+font-weight:900;
+margin-bottom:9px;
+}
+.region{
+padding:20px 0;
+border-bottom:1px solid var(--line);
+}
+.region:last-child{
+border-bottom:0;
+padding-bottom:0;
+}
+.region p{font-size:15px}
+.links{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:9px;
+margin-top:13px;
+}
+.links a,.official-link{
+display:flex;
+align-items:center;
+justify-content:center;
+min-height:49px;
+padding:12px 9px;
+background:var(--deep);
+color:var(--gold);
+border:1px solid #8195a2;
+border-radius:9px;
+text-align:center;
+text-decoration:none;
+font-size:14px;
+font-weight:800;
+}
+.official-link{margin-top:15px}
+.links a:hover,.official-link:hover{
+background:#41647a;
+}
+.steps{
+list-style:none;
+padding:0;
+margin:0;
+counter-reset:step;
+}
+.steps li{
+counter-increment:step;
+position:relative;
+padding:18px 8px 18px 54px;
+border-bottom:1px solid var(--line);
+color:var(--muted);
+}
+.steps li:before{
+content:counter(step);
+position:absolute;
+top:19px;
+left:6px;
+width:33px;
+height:33px;
+display:grid;
+place-items:center;
+border-radius:50%;
+background:var(--gold);
+color:var(--deep);
+font-weight:900;
+}
+.steps li:last-child{border-bottom:0}
+.faq{
+padding:19px 0;
+border-bottom:1px solid var(--line);
+}
+.faq:last-child{
+border-bottom:0;
+padding-bottom:0;
+}
+.faq h3{font-size:18px}
+.support{border:1px solid var(--gold)}
+footer{
+background:#0e2535;
+padding:35px 0 42px;
+border-top:1px solid var(--line);
+text-align:center;
+}
+.social{
+display:grid;
+grid-template-columns:repeat(4,minmax(0,1fr));
+gap:10px;
+margin-bottom:28px;
+}
+.social a{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:8px;
+min-height:56px;
+padding:12px 6px;
+border:1px solid var(--line);
+border-radius:11px;
+background:var(--panel);
+text-decoration:none;
+font-size:14px;
+font-weight:800;
+}
+.social svg{
+width:26px;
+height:26px;
+flex-shrink:0;
+}
+.info{
+border-top:1px solid var(--line);
+padding-top:23px;
+color:var(--muted);
+font-size:15px;
+line-height:2.2;
+}
+.info div{margin:5px 0}
+.info a{
+color:var(--gold);
+font-size:24px;
+font-weight:900;
+text-decoration:none;
+}
+.company{
+font-size:23px;
+color:var(--gold);
+font-weight:900;
+}
+.copyright{
+font-size:12px;
+color:#b8cbd7;
+margin-top:18px;
+}
+a:focus-visible{
+outline:3px solid #fee500;
+outline-offset:3px;
+}
+@media(max-width:600px){
+.hero{padding:10px 10px 0}
+.hero-frame{
+min-height:420px;
+border-radius:14px;
+}
+.hero-frame img{min-height:420px}
+.hero-copy{top:5%;padding:12px 7px}
+h1{font-size:clamp(28px,8.5vw,39px)}
+.hero-label{font-size:11px;margin-bottom:12px}
+.hero-bottom{font-size:23px}
+.estimate{padding:20px 12px 26px}
+.estimate a{font-size:22px;min-height:65px}
+.wrap{padding:0 14px}
+main{padding:25px 0 30px}
+.panel{padding:23px 16px;margin-bottom:20px}
+h2{font-size:26px}
+h3{font-size:20px}
+p{font-size:16px;line-height:1.95}
+.grid{grid-template-columns:1fr;gap:12px}
+.links{grid-template-columns:1fr}
+.social{grid-template-columns:repeat(2,minmax(0,1fr))}
+.social a{font-size:14px}
+}
+@media(max-width:360px){
+.wrap{padding:0 11px}
+.panel{padding:20px 13px}
+h1{font-size:27px}
+.social a{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+}
+</style>
 </head>
+
 <body>
-  <main>
-    <h1>통합중고가전센터</h1>
-    <p>전국 지역별 중고가전 매입 및 가전제품 정리 안내</p>
-    <p>냉장고·세탁기·건조기·에어컨·TV 등 제품의 제조연도와 상태에 따른 매입 정보를 제공합니다.</p>
-    <a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/">
-      통합중고가전센터 홈페이지 방문
-    </a>
-  </main>
+
+<header class="hero">
+<div class="hero-frame">
+
+<img src="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/file_0000000038d08209a33c733449145af0.png" alt="냉장고 세탁기 건조기 에어컨 등 중고가전 안내 사진" fetchpriority="high">
+
+<div class="hero-copy">
+<span class="hero-label">EVER KOREA · COMPANY PROFILE</span>
+<h1>통합중고가전센터</h1>
+<div class="hero-rule"></div>
+<p>냉장고 · 세탁기 · 건조기 · 에어컨</p>
+</div>
+
+<div class="hero-bottom">
+새로운 생활을 준비하는<br>
+중고가전 전문센터
+<span>이사 · 신제품 교체 · 가전 일괄정리</span>
+</div>
+
+</div>
+</header>
+
+<div class="estimate">
+<a href="https://tonghap-used-center.github.io/tonghap-center/">
+<svg viewBox="0 0 36 36" aria-hidden="true">
+<path fill="#191919" d="M18 5C9 5 2 11 2 18c0 4 3 8 7 10l-2 6 8-4c1 0 2 1 3 1 9 0 16-6 16-13S27 5 18 5Z"/>
+</svg>
+무료견적보기
+</a>
+</div>
+
+<main class="wrap">
+
+<section class="panel intro">
+<p class="eyebrow">01 · ABOUT OUR COMPANY</p>
+<h2>통합중고가전센터</h2>
+
+<p>안녕하세요. 통합중고가전센터 홈페이지를 방문해 주셔서 감사합니다.</p>
+
+<p>새로운 집으로 이사를 준비하면서 가장 먼저 결정해야 하는 일 중 하나는 지금 사용하고 있는 가전제품을 계속 사용할 것인지, 새로운 제품으로 교체할 것인지 선택하는 일입니다.</p>
+
+<p>냉장고와 세탁기는 이삿날까지 사용해야 하고, 에어컨은 설치된 상태에서 안전하게 분리해야 합니다. 건조기와 세탁기가 함께 설치되어 있다면 이동 방법도 고려해야 합니다.</p>
+
+<p>제품마다 정리해야 하는 시점과 조건이 다르기 때문에 여러 가전제품을 동시에 정리하는 과정이 생각보다 복잡해질 수 있습니다.</p>
+
+<div class="highlight">
+<strong>아직 사용할 수 있는 가전제품의 가치를 확인하고 고객의 생활 일정에 맞는 정리 방법을 안내하는 것이 통합중고가전센터의 운영 방향입니다.</strong>
+</div>
+
+<p>통합중고가전센터는 가정용 대형 가전을 중심으로 제품의 상태와 설치 환경, 고객의 희망 일정을 고려한 전문 상담을 제공합니다.</p>
+
+<p>가전제품 한 대부터 여러 종류의 제품을 함께 정리하는 경우까지 필요한 정보를 확인하고 지역별 방문견적을 상담해 드립니다.</p>
+</section>
+
+<section class="panel">
+<p class="eyebrow">02 · OUR SERVICES</p>
+<h2>통합중고가전센터 전문 서비스</h2>
+
+<div class="grid">
+
+<article class="item">
+<span class="number">01</span>
+<h3>이사 가전제품 정리</h3>
+<p>이삿날까지 사용해야 하는 냉장고와 세탁기, 에어컨 등의 정리 일정을 상담합니다. 이사 차량과 가전 반출 일정이 겹치지 않도록 사전에 필요한 조건을 확인합니다.</p>
+</article>
+
+<article class="item">
+<span class="number">02</span>
+<h3>신제품 교체 가전 상담</h3>
+<p>새로운 냉장고나 세탁기, 건조기를 구입하면서 기존 제품을 정리해야 하는 경우 신제품 배송일과 기존 가전의 정리 가능 일정을 함께 확인합니다.</p>
+</article>
+
+<article class="item">
+<span class="number">03</span>
+<h3>가정용 중고가전 일괄정리</h3>
+<p>여러 대의 가전제품을 정리할 때 각각의 제품 정보와 설치 위치를 확인하여 전체 상담을 진행합니다. 품목별 견적과 방문 일정을 함께 검토할 수 있습니다.</p>
+</article>
+
+<article class="item">
+<span class="number">04</span>
+<h3>지역별 무료 사진견적</h3>
+<p>가전제품 전체 사진과 모델명, 제조연도, 정상 작동 여부를 바탕으로 사전 상담을 진행합니다. 필요한 경우 현장 방문 일정을 협의합니다.</p>
+</article>
+
+</div>
+</section>
+
+<section class="panel">
+<p class="eyebrow">03 · HOME APPLIANCES</p>
+<h2>전문 취급 가전제품</h2>
+
+<div class="grid">
+
+<article class="item">
+<h3>삼성 · LG 냉장고</h3>
+<p>비스포크, 디오스, 오브제컬렉션, 양문형, 4도어, 일반형 냉장고 등 다양한 가정용 냉장설비를 상담합니다.</p>
+<p>냉각 성능과 내부 상태, 제품 모델 및 용량을 확인합니다.</p>
+</article>
+
+<article class="item">
+<h3>드럼세탁기 · 통돌이세탁기</h3>
+<p>세탁 용량과 제품의 작동 상태, 탈수 기능 및 설치 환경을 확인합니다. 세탁실 출입구와 급배수 연결 상태도 상담에 필요한 정보입니다.</p>
+</article>
+
+<article class="item">
+<h3>의류건조기 · 워시타워</h3>
+<p>건조 용량과 작동 방식, 직렬 설치 또는 일체형 설치 여부를 확인합니다. 세탁기와 함께 정리하는 경우 전체 설치 사진을 준비해 주세요.</p>
+</article>
+
+<article class="item">
+<h3>스탠드 · 벽걸이 · 투인원 에어컨</h3>
+<p>냉방 성능과 실내기 및 실외기의 모델 정보를 확인합니다. 실외기가 외벽이나 고층에 설치된 경우 안전한 분리 조건을 먼저 검토합니다.</p>
+</article>
+
+<article class="item">
+<h3>LED · OLED · QLED TV</h3>
+<p>화면 크기와 제조연도, 세부 모델, 화면 상태를 확인합니다. 벽걸이형과 스탠드형은 설치 구조에 따라 정리 조건이 달라질 수 있습니다.</p>
+</article>
+
+<article class="item">
+<h3>취급 제외 및 참고사항</h3>
+<p>안마의자와 공기청정기는 취급 대상에서 제외합니다. 심하게 파손되거나 재사용이 어려운 제품은 공식 폐가전 수거 서비스를 확인해 주세요.</p>
+</article>
+
+</div>
+
+<div class="highlight">
+<p>같은 제조사의 제품이라도 모델과 용량, 제조연도 및 실제 작동 상태에 따라 견적 조건은 달라질 수 있습니다.</p>
+</div>
+</section>
+
+<section class="panel">
+<p class="eyebrow">04 · CUSTOMER INFORMATION</p>
+<h2>중고가전 정리 전 확인해야 할 사항</h2>
+
+<h3>신제품 배송 날짜부터 확인하세요.</h3>
+
+<p>냉장고와 세탁기는 생활에 꼭 필요한 제품입니다. 기존 제품을 너무 일찍 정리하면 신제품이 도착하기 전까지 불편할 수 있습니다.</p>
+
+<p>배송 예정일과 설치 일정을 확인한 뒤 기존 가전의 정리 날짜를 협의하면 생활의 불편을 줄이는 데 도움이 됩니다.</p>
+
+<h3>제품을 분리하기 전에 사진을 준비하세요.</h3>
+
+<p>정상적으로 작동하는 모습을 확인할 수 있는 상태에서 제품 사진과 모델명을 준비하면 상담에 도움이 됩니다.</p>
+
+<p>특히 에어컨과 직렬 설치된 세탁기 및 건조기는 제품을 임의로 분리하기보다 설치 구조와 안전한 작업 조건을 먼저 확인하는 것이 좋습니다.</p>
+
+<h3>가전제품이 이동할 공간을 확인하세요.</h3>
+
+<p>대형 냉장고는 현관과 복도의 폭, 엘리베이터 크기에 따라 이동 방법이 달라질 수 있습니다.</p>
+
+<p>아파트 관리사무소의 작업 규정이나 차량 출입 조건이 있다면 방문 상담 전에 알려주세요.</p>
+</section>
+
+<section class="panel">
+<p class="eyebrow">05 · REGIONAL NETWORK</p>
+<h2>지역별 중고가전 전문 홈페이지</h2>
+
+<p>통합중고가전센터에서 운영하는 지역별 전문 홈페이지입니다. 거주 지역에 맞는 상세 정보를 확인하실 수 있습니다.</p>
+
+<article class="region">
+<h3>대구중고가전</h3>
+<p>아파트와 일반주택의 가전 교체, 가족 이사에 따른 냉장고 및 세탁기 정리 정보를 안내합니다.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/대구중고가전.html">대구중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>경산중고가전</h3>
+<p>사동과 백천동, 중산동 등 주거지역의 가전 교체 및 이사 일정에 맞는 정리 정보를 확인할 수 있습니다.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/gyeongsan3.html">경산 지역 전문정보 ›</a>
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/경산중고가전.html">경산중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>현풍중고가전</h3>
+<p>현풍과 테크노폴리스 생활권의 신규 입주 및 신제품 교체 가전 상담 정보를 안내합니다.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/현풍중고가전.html">현풍중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>구미중고가전</h3>
+<p>직장 이동과 가족 이사 등으로 여러 가전제품을 함께 정리할 때 필요한 정보를 확인할 수 있습니다.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/gumi3.html">구미 지역 전문정보 ›</a>
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/구미중고가전.html">구미중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>김천중고가전</h3>
+<p>혁신도시와 기존 주거지역의 냉장고, 세탁기, 건조기 등 가정용 대형 가전 정리 정보를 안내합니다.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/김천중고가전.html">김천중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>안동중고가전</h3>
+<p>아파트와 단독주택의 설치 환경을 고려한 가전제품 상담 및 방문 일정 안내입니다.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/andong3.html">안동 지역 전문정보 ›</a>
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/안동중고가전.html">안동중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>포항중고가전</h3>
+<p>포항 남구와 북구의 에어컨, 냉장고, 세탁기 등 가전제품 정리 관련 정보를 확인하세요.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/포항중고가전.html">포항중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>경주중고가전</h3>
+<p>주택과 아파트에서 사용하던 가전제품의 교체 및 제품별 상담 정보를 제공합니다.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/gyeongju3.html">경주 지역 전문정보 ›</a>
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/경주중고가전.html">경주중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>부산중고가전</h3>
+<p>고층 아파트와 다양한 주택 형태에 따른 대형 가전제품 정리 및 이사 관련 정보를 안내합니다.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/busan3.html">부산 지역 전문정보 ›</a>
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/busan31.html">부산 이사 가전 안내 ›</a>
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/부산중고가전.html">부산중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>울산중고가전</h3>
+<p>냉장고와 세탁기, 에어컨의 신제품 교체 및 기존 제품 정리 방법을 확인할 수 있습니다.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/ulsan3.html">울산 지역 전문정보 ›</a>
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/ulsan31.html">울산 이사 가전 안내 ›</a>
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/울산중고가전.html">울산중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>창원중고가전</h3>
+<p>의창구, 성산구, 마산 및 진해 생활권의 아파트 가전 교체와 이사 관련 전문정보입니다.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/changwon3.html">창원 지역 전문정보 ›</a>
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/changwon31.html">창원 이사 가전 안내 ›</a>
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/창원중고가전.html">창원중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>김해중고가전</h3>
+<p>내외동과 장유 생활권의 여러 가전제품 일괄정리 및 제품별 견적 상담 정보를 안내합니다.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/gimhae3.html">김해 지역 전문정보 ›</a>
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/gimhae31.html">김해 이사 가전 안내 ›</a>
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/김해중고가전.html">김해중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>양산중고가전</h3>
+<p>물금과 증산 신도시의 아파트 입주 및 냉장고, 세탁기, 건조기 교체 정보를 제공합니다.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/yangsan3.html">양산 지역 전문정보 ›</a>
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/yangsan31.html">양산 이사 가전 안내 ›</a>
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/양산중고가전.html">양산중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>진주중고가전</h3>
+<p>신혼살림과 가족 이사, 기존 가전제품 교체에 필요한 지역별 상담 정보를 확인할 수 있습니다.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/진주중고가전.html">진주중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>사천중고가전</h3>
+<p>직장 이동과 거주지 변경에 따른 가전제품 정리 및 방문 일정 관련 정보를 안내합니다.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/사천중고가전.html">사천중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>거제중고가전</h3>
+<p>이사 날짜에 맞춘 가전제품 정리와 에어컨 설치 환경 등 상담에 필요한 정보를 확인하세요.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/geoje3.html">거제 지역 전문정보 ›</a>
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/거제중고가전.html">거제중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>통영중고가전</h3>
+<p>주택과 아파트의 대형 가전제품 이동 조건 및 지역별 정리 상담 정보를 제공합니다.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/통영중고가전.html">통영중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<article class="region">
+<h3>대전중고가전</h3>
+<p>신제품 교체와 이사에 따른 가정용 중고가전 상담 및 방문 가능 일정에 관한 안내입니다.</p>
+<div class="links">
+<a href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/대전중고가전.html">대전중고가전 상세 안내 ›</a>
+</div>
+</article>
+
+<a class="official-link" href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/">통합중고가전센터 상세 서비스 안내 ›</a>
+
+</section>
+
+<section class="panel">
+<p class="eyebrow">06 · CONSULTATION PROCESS</p>
+<h2>중고가전 무료견적 상담 절차</h2>
+
+<ol class="steps">
+
+<li>
+<strong>상담 지역 확인</strong><br>
+가전제품이 설치된 지역과 주거 형태를 알려주세요.
+</li>
+
+<li>
+<strong>가전제품 사진 준비</strong><br>
+제품 전체 사진과 모델명이 표시된 사진을 준비합니다.
+</li>
+
+<li>
+<strong>제품별 상태 확인</strong><br>
+제조연도와 정상 작동 여부, 설치 상태를 확인합니다.
+</li>
+
+<li>
+<strong>무료견적 상담</strong><br>
+제품 정보와 현장 조건을 바탕으로 상담을 진행합니다.
+</li>
+
+<li>
+<strong>방문 일정 예약</strong><br>
+이사 날짜 또는 신제품 배송일을 고려하여 방문 가능 일정을 협의합니다.
+</li>
+
+</ol>
+
+<div class="highlight">
+<p>사진견적은 사전 상담 과정이며 정확한 견적은 제품의 실제 상태와 설치 환경, 현장 확인 결과에 따라 달라질 수 있습니다.</p>
+</div>
+</section>
+
+<section class="panel">
+<p class="eyebrow">07 · FREQUENTLY ASKED QUESTIONS</p>
+<h2>중고가전 자주 묻는 질문</h2>
+
+<article class="faq">
+<h3>Q. 냉장고 한 대만 정리해도 되나요?</h3>
+<p>한 가지 품목부터 여러 종류의 가전제품까지 상담할 수 있습니다. 제품 정보와 지역, 방문 가능 일정을 확인합니다.</p>
+</article>
+
+<article class="faq">
+<h3>Q. 여러 가전제품을 동시에 정리할 수 있나요?</h3>
+<p>냉장고와 세탁기, 건조기, 에어컨, TV 등 여러 제품의 정보를 함께 전달해 주시면 전체 정리 가능 여부를 상담합니다.</p>
+</article>
+
+<article class="faq">
+<h3>Q. 이삿날까지 가전을 사용할 수 있나요?</h3>
+<p>희망 날짜를 미리 알려주시면 방문 가능한 일정을 협의할 수 있습니다. 이사 작업과 가전제품 이동 시간이 겹치지 않도록 사전에 조율하는 것이 좋습니다.</p>
+</article>
+
+<article class="faq">
+<h3>Q. 사진만으로 견적 상담이 가능한가요?</h3>
+<p>제품 사진과 모델명, 제조연도 및 정상 작동 여부를 통해 사전 상담을 진행할 수 있습니다. 정확한 견적은 추가 확인이 필요할 수 있습니다.</p>
+</article>
+
+<article class="faq">
+<h3>Q. 삼성과 LG 제품을 함께 상담할 수 있나요?</h3>
+<p>제조사가 서로 다른 제품도 함께 상담할 수 있습니다. 제품별 모델과 용량, 실제 상태를 확인합니다.</p>
+</article>
+
+<article class="faq">
+<h3>Q. 설치된 에어컨도 정리할 수 있나요?</h3>
+<p>실내기와 실외기의 모델 및 설치 위치를 확인합니다. 안전한 분리가 가능한 환경인지 사전에 검토해야 합니다.</p>
+</article>
+
+<article class="faq">
+<h3>Q. 세탁기와 건조기가 함께 설치되어 있는데 어떻게 하나요?</h3>
+<p>직렬 설치 또는 일체형 설치 상태가 보이는 사진을 준비해 주세요. 제품의 구조와 이동 조건을 확인하여 상담합니다.</p>
+</article>
+
+<article class="faq">
+<h3>Q. 오래된 가전제품도 상담할 수 있나요?</h3>
+<p>제조연도뿐 아니라 제품 종류와 실제 작동 상태, 재사용 가능성을 함께 검토합니다. 재사용이 어려운 제품은 공식 폐가전 수거 서비스를 참고해 주세요.</p>
+</article>
+
+</section>
+
+<section class="panel support">
+<p class="eyebrow">08 · OFFICIAL RECYCLING INFORMATION</p>
+<h2>폐가전 무상방문수거 안내</h2>
+
+<p>모든 가전제품이 다시 사용할 수 있는 상태를 유지하는 것은 아닙니다.</p>
+
+<p>오랜 사용으로 정상적인 기능을 유지하기 어렵거나 재사용이 불가능한 제품은 공식 폐가전 무상방문수거 서비스의 이용 가능 여부를 확인하시기 바랍니다.</p>
+
+<p>품목과 수량, 제품 상태 및 사전 철거 조건에 따라 접수 가능 여부가 달라질 수 있습니다.</p>
+
+<div class="highlight">
+<strong>공식 폐가전 수거 대표번호</strong><br>
+<a href="tel:15990903" style="font-size:24px;font-weight:900;color:#f0d6a0;text-decoration:none">1599-0903</a>
+</div>
+
+<a class="official-link" href="https://www.15990903.or.kr/" target="_blank" rel="noopener noreferrer">폐가전 무상방문수거 공식 홈페이지 ↗</a>
+
+<p style="font-size:14px;margin-top:16px">위 서비스는 통합중고가전센터와 별도로 운영되는 공식 폐가전 수거 서비스입니다.</p>
+</section>
+
+<section class="panel intro">
+<p class="eyebrow">09 · OUR COMMITMENT</p>
+<h2>새로운 생활을 준비하는 고객과 함께</h2>
+
+<p>가전제품을 정리하는 이유는 고객마다 다릅니다.</p>
+
+<p>더 넓은 집으로 이사를 준비하는 가족도 있고, 오래 사용한 가전을 새로운 제품으로 교체하려는 분도 계십니다. 자녀의 독립이나 직장 이동으로 생활 환경이 달라지는 경우도 있습니다.</p>
+
+<p>그 과정에서 필요한 가전제품은 계속 사용하고, 정리해야 하는 제품은 적절한 방법을 찾는 것이 중요합니다.</p>
+
+<p>통합중고가전센터는 고객의 상황과 제품의 특성을 고려하여 필요한 정보를 전달하고 편리한 정리 방법을 상담하겠습니다.</p>
+
+<p>앞으로도 가전제품을 정리하는 과정에서 믿고 문의할 수 있는 전문센터가 되도록 노력하겠습니다.</p>
+
+<p>방문해 주셔서 감사합니다. 새로운 생활에도 건강과 행복이 함께하시기를 바랍니다.</p>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+
+<p class="eyebrow">OFFICIAL SOCIAL CHANNELS</p>
+<h2>통합중고가전센터 공식 SNS</h2>
+
+<nav class="social" aria-label="공식 SNS 채널">
+
+<a href="https://m.blog.naver.com/kimsuyoung0118" target="_blank" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" aria-hidden="true">
+<rect width="24" height="24" rx="5" fill="#03c75a"/>
+<path fill="#fff" d="M6 6h4l4.3 6V6H18v12h-4l-4.3-6V18H6z"/>
+</svg>
+네이버 블로그
+</a>
+
+<a href="https://naver.me/GtYTKGOO" target="_blank" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" aria-hidden="true">
+<rect width="24" height="24" rx="6" fill="#03c75a"/>
+<path fill="#fff" d="M8 5l10 7-10 7z"/>
+</svg>
+네이버 클립
+</a>
+
+<a href="https://www.instagram.com/technician_kim_pro_82/" target="_blank" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" aria-hidden="true">
+<defs>
+<linearGradient id="instagramGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+<stop stop-color="#feda75"/>
+<stop offset=".45" stop-color="#d62976"/>
+<stop offset="1" stop-color="#4f5bd5"/>
+</linearGradient>
+</defs>
+<rect width="24" height="24" rx="6" fill="url(#instagramGradient)"/>
+<rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="#fff" stroke-width="2"/>
+<circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" stroke-width="2"/>
+<circle cx="17" cy="7" r="1.2" fill="#fff"/>
+</svg>
+인스타그램
+</a>
+
+<a href="https://www.youtube.com/channel/UCo3Bu9YAJvMjAS2i_94Z3fQ" target="_blank" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" aria-hidden="true">
+<rect x="1" y="4" width="22" height="16" rx="5" fill="#ff0033"/>
+<path d="M10 8l7 4-7 4z" fill="#fff"/>
+</svg>
+유튜브
+</a>
+
+</nav>
+
+<div class="info">
+
+<div class="company">통합중고가전센터</div>
+
+<div>사업자 상호 : 에버코리아 · EVER KOREA</div>
+
+<div>사업자등록번호 : 403-46-00681</div>
+
+<div>대표전화</div>
+
+<div>
+<a href="tel:01088775951">010-8877-5951</a>
+</div>
+
+</div>
+
+<div class="copyright">
+Copyright &copy; EVER KOREA. All Rights Reserved.
+</div>
+
+</div>
+</footer>
+
 </body>
 </html>
