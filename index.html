@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>통합중고가전센터</title>
-<meta name="description" content="통합중고가전센터 공식 회사소개. 에버코리아 중고가전 매입 및 판매, 냉장고 세탁기 건조기 에어컨 TV 일괄매입, 무료견적 및 현금 지급 안내.">
+<meta name="description" content="통합중고가전센터 공식 홈페이지. 대구 경산 현풍 구미 김천 안동 포항 경주 부산 울산 창원 김해 양산 진주 사천 거제 통영 대전 중고가전 매입 및 판매 전문 상담. 냉장고 세탁기 건조기 에어컨 TV 워시타워 일괄매입 및 무료견적 안내.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#173d32">
 <link rel="canonical" href="https://nazsxc367958-arch.github.io/">
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="통합중고가전센터">
 <meta property="og:title" content="통합중고가전센터">
-<meta property="og:description" content="가전제품의 새로운 가치를 연결하는 중고가전 전문센터. 회사소개 및 지역별 중고가전 매입 안내.">
+<meta property="og:description" content="중고가전 매입 및 판매 전문센터. 대구 경북 부산 울산 경남 대전 지역별 냉장고 세탁기 건조기 에어컨 TV 일괄매입 상담.">
 <meta property="og:url" content="https://nazsxc367958-arch.github.io/">
 <meta property="og:image" content="https://nazsxc367958-arch.github.io/file_00000000366c82098f36d8134e4cb1de.png">
 <script type="application/ld+json">
@@ -22,10 +22,17 @@
 "@id":"https://nazsxc367958-arch.github.io/#organization",
 "name":"통합중고가전센터",
 "legalName":"에버코리아",
+"alternateName":"EVER KOREA",
 "url":"https://nazsxc367958-arch.github.io/",
 "telephone":"+82-10-8877-5951",
+"email":"kimsuyoung0118@naver.com",
 "taxID":"403-46-00681",
-"description":"중고가전 매입 및 판매 전문 상담과 지역별 방문견적 안내",
+"description":"중고가전 매입 및 판매 전문 상담과 지역별 무료견적 안내",
+"areaServed":[
+"대구","경산","현풍","구미","김천","안동",
+"포항","경주","부산","울산","창원","김해",
+"양산","진주","사천","거제","통영","대전"
+],
 "sameAs":[
 "https://m.blog.naver.com/kimsuyoung0118",
 "https://naver.me/GtYTKGOO",
@@ -58,51 +65,136 @@ overflow-wrap:anywhere
 }
 a{color:inherit}
 img{display:block;width:100%;height:auto}
-.wrap{width:100%;max-width:1100px;margin:auto;padding:0 24px}
+.wrap{
+width:100%;
+max-width:1100px;
+margin:auto;
+padding:0 24px
+}
 .brandbar{
 background:var(--green);
 color:#fff;
 text-align:center;
 padding:17px 12px;
-font-size:13px;
+font-size:15px;
 font-weight:800;
-letter-spacing:.18em
+letter-spacing:.08em
 }
-.hero{padding:45px 0 30px;text-align:center}
-.kicker{
-color:#826b40;
-font-size:12px;
-letter-spacing:.17em;
-font-weight:900;
-margin:0 0 13px
+.hero{
+position:relative;
+isolation:isolate;
+min-height:720px;
+display:flex;
+align-items:center;
+justify-content:center;
+overflow:hidden;
+text-align:center;
+background:var(--deep);
+border-bottom:4px solid var(--gold)
+}
+.hero-bg{
+position:absolute;
+inset:0;
+width:100%;
+height:100%;
+object-fit:cover;
+object-position:center;
+z-index:-2
+}
+.hero:before{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(
+180deg,
+rgba(9,25,20,.38),
+rgba(9,25,20,.64) 45%,
+rgba(9,25,20,.78)
+);
+z-index:-1
+}
+.hero-content{
+width:100%;
+max-width:900px;
+padding:100px 20px 85px;
+color:#fff
+}
+.hero-brand{
+display:inline-block;
+border:1px solid rgba(255,255,255,.65);
+background:rgba(16,44,36,.38);
+border-radius:5px;
+padding:10px 20px;
+font-size:16px;
+font-weight:800;
+letter-spacing:.18em;
+margin:0 0 30px
 }
 h1{
-font-size:clamp(32px,8.6vw,62px);
-line-height:1.3;
-letter-spacing:-.065em;
+font-size:clamp(30px,7.5vw,62px);
+line-height:1.35;
+letter-spacing:-.055em;
 color:var(--green);
 margin:0 0 18px;
 font-weight:900
 }
-.hero p{
-font-size:clamp(17px,4.5vw,24px);
+.hero h1{
+color:#fff;
+margin:0;
+text-shadow:0 2px 8px rgba(0,0,0,.45)
+}
+.hero-rule{
+width:65px;
+height:3px;
+background:#e6d3aa;
+margin:26px auto
+}
+.hero-regions{
+font-size:clamp(13px,3.6vw,22px);
+line-height:2.05;
+font-weight:800;
+margin:0 0 30px;
+color:#fff
+}
+.hero-regions span{
+display:block
+}
+.hero-products{
+font-size:clamp(17px,4.5vw,27px);
+line-height:1.9;
+font-weight:800;
+color:#fff;
+margin:0 0 15px
+}
+.hero-service{
+font-size:clamp(19px,5vw,32px);
+line-height:1.6;
+font-weight:900;
+color:#fff;
+margin:0 0 10px
+}
+.hero-sub{
+font-size:clamp(15px,3.8vw,21px);
 font-weight:700;
-color:var(--muted);
-margin:0 0 28px
+color:#f3ead8;
+margin:0
 }
-.hero .kicker{font-size:12px;color:#826b40}
-.hero figure{max-width:620px;margin:0 auto}
-.hero img{
+.hero-caption{
+position:absolute;
+right:12px;
+bottom:12px;
+background:rgba(16,44,36,.85);
+color:#fff;
+border:1px solid rgba(255,255,255,.35);
 border-radius:5px;
-box-shadow:0 12px 35px rgba(23,61,50,.12)
+padding:6px 10px;
+font-size:12px
 }
-figcaption{
-font-size:12px;
-color:var(--muted);
-text-align:right;
-margin-top:6px
+.estimate{
+background:#fff;
+padding:24px 0 28px;
+border-bottom:1px solid var(--line)
 }
-.estimate{padding:0 0 35px}
 .estimate a{
 display:flex;
 align-items:center;
@@ -113,15 +205,33 @@ color:#191919;
 min-height:68px;
 max-width:540px;
 margin:auto;
-padding:14px 18px;
+padding:15px 18px;
 text-decoration:none;
 font-size:23px;
 font-weight:900;
-border-radius:9px;
-box-shadow:0 4px 0 #d5bf00
+border-radius:8px;
+border:1px solid #e5ce00
 }
-.estimate svg{width:29px;height:29px;flex-shrink:0}
-section{padding:48px 0;border-top:1px solid var(--line)}
+.estimate svg{
+display:block;
+width:32px;
+height:32px;
+flex-shrink:0
+}
+.estimate span{
+line-height:1.4
+}
+.kicker{
+color:#826b40;
+font-size:12px;
+letter-spacing:.17em;
+font-weight:900;
+margin:0 0 13px
+}
+section{
+padding:48px 0;
+border-top:1px solid var(--line)
+}
 h2{
 font-size:clamp(27px,6vw,42px);
 line-height:1.4;
@@ -135,7 +245,11 @@ line-height:1.5;
 color:var(--green);
 margin:0 0 12px
 }
-p{font-size:17px;line-height:1.95;margin:0 0 20px}
+p{
+font-size:17px;
+line-height:1.95;
+margin:0 0 20px
+}
 p:last-child{margin-bottom:0}
 .lead{
 font-size:clamp(21px,5vw,30px);
@@ -144,7 +258,12 @@ line-height:1.6;
 color:var(--green);
 margin-bottom:27px
 }
-.rule{width:60px;height:3px;background:var(--gold);margin:0 0 28px}
+.rule{
+width:60px;
+height:3px;
+background:var(--gold);
+margin:0 0 28px
+}
 .statement{
 background:var(--green);
 color:#fff;
@@ -176,13 +295,24 @@ font-weight:900;
 letter-spacing:.1em;
 margin-bottom:15px
 }
-.band{background:var(--green);color:#fff;padding:42px 0}
+.band{
+background:var(--green);
+color:#fff;
+padding:42px 0
+}
 .band h2,.band h3{color:#fff}
 .band .kicker{color:#e6d3aa}
 .band p{color:#eef4ef}
-.region{padding:24px 0;border-bottom:1px solid var(--line)}
+.region{
+padding:24px 0;
+border-bottom:1px solid var(--line)
+}
 .region h3{font-size:23px}
-.region p{font-size:15px;color:var(--muted);margin-bottom:12px}
+.region p{
+font-size:15px;
+color:var(--muted);
+margin-bottom:12px
+}
 .links{
 display:grid;
 grid-template-columns:repeat(2,minmax(0,1fr));
@@ -203,7 +333,9 @@ text-decoration:none;
 font-size:15px;
 font-weight:800
 }
-.links a:hover,.official-link:hover{background:#e4ece5}
+.links a:hover,.official-link:hover{
+background:#e4ece5
+}
 .official-link{margin-top:24px}
 .area-title{
 margin:30px 0 0;
@@ -214,7 +346,12 @@ font-size:21px;
 color:var(--green);
 font-weight:900
 }
-.steps{margin:0;padding:0;list-style:none;counter-reset:step}
+.steps{
+margin:0;
+padding:0;
+list-style:none;
+counter-reset:step
+}
 .steps li{
 counter-increment:step;
 position:relative;
@@ -236,7 +373,10 @@ background:var(--green);
 color:#fff;
 font-weight:900
 }
-.faq{padding:20px 0;border-bottom:1px solid var(--line)}
+.faq{
+padding:20px 0;
+border-bottom:1px solid var(--line)
+}
 .faq h3{font-size:19px}
 .faq p{font-size:16px}
 .note{
@@ -252,7 +392,10 @@ color:#fff;
 padding:42px 0;
 text-align:center
 }
-footer h2{color:#fff;font-size:28px}
+footer h2{
+color:#fff;
+font-size:28px
+}
 footer .kicker{color:#e6d3aa}
 .social{
 display:grid;
@@ -274,7 +417,12 @@ text-decoration:none;
 font-size:14px;
 font-weight:800
 }
-.social svg{width:26px;height:26px;flex-shrink:0}
+.social svg{
+display:block;
+width:26px;
+height:26px;
+flex-shrink:0
+}
 .info{
 border-top:1px solid #668577;
 padding-top:26px;
@@ -285,24 +433,70 @@ font-size:15px
 font-size:24px;
 font-weight:900;
 color:#e6d3aa;
-margin-bottom:12px
+margin-bottom:5px
 }
-.phone{font-size:28px;font-weight:900;color:#fff;text-decoration:none}
-.copyright{font-size:12px;color:#baccc1;margin-top:24px}
-a:focus-visible{outline:3px solid #bd9c55;outline-offset:4px}
+.company-en{
+font-size:17px;
+font-weight:800;
+letter-spacing:.15em;
+color:#e6d3aa;
+margin-bottom:20px
+}
+.phone{
+font-size:28px;
+font-weight:900;
+color:#fff;
+text-decoration:none
+}
+.email{
+display:inline-block;
+color:#fff;
+font-size:15px;
+text-decoration:none;
+overflow-wrap:anywhere
+}
+.copyright{
+font-size:12px;
+color:#baccc1;
+margin-top:24px
+}
+a:focus-visible{
+outline:3px solid #bd9c55;
+outline-offset:4px
+}
 @media(max-width:600px){
 .wrap{padding:0 17px}
-.hero{padding:30px 0 23px}
-.hero p{font-size:18px}
+.hero{min-height:620px}
+.hero-content{
+padding:85px 12px 70px
+}
+.hero-brand{
+font-size:14px;
+margin-bottom:25px
+}
+.hero-regions{
+font-size:clamp(12px,3.5vw,20px);
+margin-bottom:26px
+}
+.hero-rule{
+margin:24px auto
+}
 section{padding:34px 0}
 h2{font-size:28px}
 h3{font-size:20px}
 p{font-size:16px;line-height:1.95}
-.grid,.links{grid-template-columns:1fr}
+.grid,.links{
+grid-template-columns:1fr
+}
 .item{padding:21px 18px}
-.statement{padding:23px 19px;font-size:20px}
-.social{grid-template-columns:repeat(2,minmax(0,1fr))}
-.estimate a{font-size:22px}
+.statement{
+padding:23px 19px;
+font-size:20px
+}
+.social{
+grid-template-columns:repeat(2,minmax(0,1fr))
+}
+.estimate a{font-size:20px}
 .band{padding:32px 0}
 }
 @media(prefers-reduced-motion:reduce){
@@ -311,110 +505,168 @@ html{scroll-behavior:auto}
 </style>
 </head>
 <body>
-<div class="brandbar">EVER KOREA · COMPANY PROFILE</div>
+
+<div class="brandbar">고객센터</div>
+
 <header class="hero">
-<div class="wrap">
-<p class="kicker">REUSE · VALUE · TRUST</p>
+
+<img class="hero-bg"
+src="https://nazsxc367958-arch.github.io/file_00000000366c82098f36d8134e4cb1de.png"
+alt="중고가전 전문 매장 참고 이미지"
+fetchpriority="high">
+
+<div class="hero-content">
+
+<div class="hero-brand">EVER KOREA</div>
+
 <h1>통합중고가전센터</h1>
-<p>가전제품의 새로운 가치를 연결합니다.</p>
-<figure>
-<img src="https://nazsxc367958-arch.github.io/file_00000000366c82098f36d8134e4cb1de.png" alt="대형 중고가전 전문 매장 외관 이미지 예시" fetchpriority="high">
-<figcaption>매장 이미지 예시</figcaption>
-</figure>
+
+<div class="hero-rule"></div>
+
+<div class="hero-regions">
+<span>대구 · 경산 · 현풍 · 구미 · 김천 · 안동</span>
+<span>포항 · 경주 · 부산 · 울산 · 창원 · 김해</span>
+<span>양산 · 진주 · 사천 · 거제 · 통영 · 대전</span>
 </div>
+
+<p class="hero-products">
+냉장고 · 세탁기 · 건조기<br>
+에어컨 · TV · 워시타워
+</p>
+
+<p class="hero-service">
+중고가전 매입 및 판매 전문센터
+</p>
+
+<p class="hero-sub">
+이사 및 신제품 교체 가전 일괄매입
+</p>
+
+</div>
+
+<div class="hero-caption">매장 참고 이미지</div>
+
 </header>
+
 <div class="estimate">
 <div class="wrap">
-<a href="https://tonghap-used-center.github.io/tonghap-center/">
+
+<a href="https://tonghap-used-center.github.io/tonghap-center/"
+aria-label="무료견적 상담 홈페이지 열기">
+
 <svg viewBox="0 0 36 36" aria-hidden="true">
-<path fill="#191919" d="M18 5C9 5 2 11 2 18c0 4 3 8 7 10l-2 6 8-4c1 0 2 1 3 1 9 0 16-6 16-13S27 5 18 5Z"/>
+<path fill="#191919"
+d="M18 4C8.6 4 2 10 2 17.5c0 4.7 2.8 8.7 7.2 11.1L7.5 34l7.2-4.3c1.1.2 2.2.3 3.3.3 9.4 0 16-5.6 16-12.5S27.4 4 18 4Z"/>
+<text x="18" y="21"
+font-size="8"
+font-weight="900"
+font-family="Arial,sans-serif"
+text-anchor="middle"
+fill="#fee500">TALK</text>
 </svg>
-무료견적보기
+
+<span>카카오톡 무료견적 상담</span>
+
 </a>
+
 </div>
 </div>
+
 <main>
+
 <section>
 <div class="wrap">
-<p class="kicker">01 · ABOUT EVER KOREA</p>
-<h2>통합중고가전센터</h2>
+<p class="kicker">01 · COMPANY PROFILE</p>
+
+<h2>통합중고가전센터 회사소개</h2>
 <div class="rule"></div>
-<p class="lead">누군가의 생활을 함께했던 가전제품이 또 다른 누군가의 새로운 생활을 시작하는 데 도움이 될 수 있습니다.</p>
+
+<p class="lead">
+사용하던 가전제품의 가치를 다시 발견하고 고객의 새로운 생활을 함께 준비합니다.
+</p>
 
 <p>안녕하세요. 통합중고가전센터 공식 홈페이지를 방문해 주신 모든 분께 진심으로 감사드립니다.</p>
 
-<p>우리가 매일 사용하는 냉장고와 세탁기, 건조기, 에어컨에는 저마다의 사용 시간이 있습니다. 새로운 집으로 이사를 가거나 생활 환경이 달라지면서 아직 충분히 사용할 수 있는 제품을 정리해야 하는 순간도 찾아옵니다.</p>
+<p>새로운 집으로 이사를 준비하거나 오래 사용했던 가전제품을 신제품으로 교체할 때, 아직 정상적으로 사용할 수 있는 냉장고와 세탁기, 건조기, 에어컨을 어떻게 정리해야 할지 고민하게 됩니다.</p>
 
-<p>사용하던 가전제품을 정리하는 일은 단순히 집 안의 공간을 비우는 것만을 의미하지 않습니다. 그동안 사용해 온 제품의 가치를 확인하고 앞으로의 생활을 준비하는 과정이기도 합니다.</p>
+<p>사용하던 가전제품이라고 해서 모두 버려야 하는 것은 아닙니다. 제조연도와 제품의 상태, 모델에 따라 중고가전으로서 충분한 가치를 가지고 있을 수 있습니다.</p>
 
-<p>에버코리아 통합중고가전센터는 이러한 생활의 변화에 필요한 중고가전 매입 및 판매 상담을 제공하는 전문센터입니다. 제품의 제조사와 모델, 사용 상태, 설치 환경을 종합적으로 살펴보고 고객의 상황에 맞는 거래 방법을 안내합니다.</p>
+<p>통합중고가전센터는 가정에서 사용하던 대형 가전제품의 중고 매입과 판매를 전문으로 상담하는 센터입니다. 제품별 특성과 설치 환경, 고객의 생활 일정까지 고려하여 적절한 거래 방법을 안내합니다.</p>
 
 <div class="statement">
-좋은 가전제품의 가치를 다시 발견하고 고객의 새로운 생활을 함께 준비하겠습니다.
+중고가전의 가치를 존중하고 고객이 충분한 정보를 바탕으로 거래를 결정할 수 있도록 노력하겠습니다.
 </div>
 
-<p>가전제품을 정리해야 하는 고객에게는 제품의 상태에 맞는 견적과 거래 조건을 안내하고, 중고가전이 필요한 고객에게는 제품별 특성과 사용 목적을 고려한 상담을 제공합니다.</p>
+<p>냉장고 한 대를 정리하는 고객부터 이사를 앞두고 여러 종류의 가전제품을 한꺼번에 정리해야 하는 고객까지 각각의 상황에 맞는 상담을 진행합니다.</p>
 
-<p>저희가 중요하게 생각하는 것은 거래의 규모보다 고객이 충분한 정보를 바탕으로 결정할 수 있는 환경입니다. 냉장고 한 대를 정리하는 고객도, 이사를 앞두고 집 안의 가전제품을 일괄 정리하는 고객도 각각의 사정에 맞는 상담을 받을 수 있도록 노력하고 있습니다.</p>
+<p>대구, 경산, 현풍, 구미, 김천, 안동, 포항, 경주를 비롯하여 부산, 울산, 창원, 김해, 양산, 진주, 사천, 거제, 통영, 대전까지 지역별 중고가전 매입 및 판매 정보를 제공하고 있습니다.</p>
 
-<p>대전에서 대구와 경북, 울산과 부산, 경남에 이르기까지 지역별 전문 홈페이지를 운영하며 중고가전 거래에 필요한 정보를 전달하고 있습니다. 지역과 제품의 특성에 따라 방문 가능 여부와 일정을 협의하여 안내합니다.</p>
+<p>제품의 종류와 지역에 따라 방문 가능 여부를 확인하고 고객님의 일정에 맞추어 거래 방법을 협의합니다.</p>
 
-<p>통합중고가전센터는 앞으로도 재사용 가능한 가전제품의 가치를 존중하고 고객과의 신뢰를 바탕으로 지속적인 사업 운영을 이어가겠습니다.</p>
+<p>통합중고가전센터는 재사용할 수 있는 가전제품의 가치를 소중하게 생각하며 고객과의 신뢰를 바탕으로 전문적인 상담을 이어가겠습니다.</p>
+
 </div>
 </section>
 
 <div class="band">
 <div class="wrap">
+
 <p class="kicker">02 · OUR BUSINESS PHILOSOPHY</p>
-<h2>거래의 시작부터 마무리까지</h2>
 
-<p>중고가전 거래에는 제품의 가치뿐 아니라 고객의 시간과 생활 일정도 중요합니다. 제품을 언제까지 사용해야 하는지, 새로운 가전은 언제 도착하는지, 현장에서는 어떤 작업이 필요한지 함께 확인하는 것이 저희의 상담 방향입니다.</p>
+<h2>중고가전 거래의 시작부터 마무리까지</h2>
 
-<p>고객이 거래 조건을 이해하고 충분히 검토한 뒤 결정할 수 있도록 필요한 정보를 전달하겠습니다. 확인되지 않은 가격을 먼저 약속하기보다 제품의 실제 상태와 거래 조건을 확인하는 것을 중요하게 생각합니다.</p>
+<p>중고가전 거래에서 중요한 것은 제품의 가격만이 아닙니다. 고객이 제품을 언제까지 사용해야 하는지, 이삿날은 언제인지, 새로운 가전제품의 배송 일정은 어떻게 되는지도 함께 고려해야 합니다.</p>
+
+<p>제품의 상태와 거래 조건을 정확하게 확인하고 고객이 충분히 검토한 뒤 결정할 수 있도록 필요한 정보를 전달하겠습니다.</p>
+
+<p>확인되지 않은 매입 가격을 먼저 약속하기보다 실제 제품 정보와 현장 조건을 바탕으로 상담하는 것을 중요하게 생각합니다.</p>
+
 </div>
 </div>
 
 <section>
 <div class="wrap">
+
 <p class="kicker">03 · BUSINESS AREAS</p>
-<h2>통합중고가전센터 주요 사업</h2>
+
+<h2>중고가전 매입 및 판매 전문센터</h2>
 
 <div class="grid">
 
 <article class="item">
 <span class="num">BUSINESS 01</span>
 <h3>중고가전 전문 매입</h3>
-<p>냉장고, 세탁기, 건조기, 에어컨, TV 등 가정용 대형 가전제품을 중심으로 매입 상담을 진행합니다. 제품별 모델과 제조연도, 작동 상태를 확인하고 거래 가능 여부를 안내합니다.</p>
+<p>냉장고, 세탁기, 건조기, 에어컨, TV, 워시타워 등 가정용 대형 가전제품을 중심으로 중고가전매입 상담을 진행합니다. 제조사와 모델명, 제조연도, 정상 작동 여부를 확인하여 거래 가능 여부를 안내합니다.</p>
 </article>
 
 <article class="item">
 <span class="num">BUSINESS 02</span>
 <h3>중고가전 판매 상담</h3>
-<p>새로운 생활을 준비하는 고객이 필요한 가전제품을 알아볼 수 있도록 제품별 상담을 제공합니다. 재고와 제품 상태, 거래 조건은 상담을 통해 확인할 수 있습니다.</p>
+<p>새로운 생활을 준비하거나 필요한 가전제품을 알아보는 고객에게 제품별 상담을 제공합니다. 제품의 재고와 상태, 사용 목적에 맞는 거래 조건을 확인할 수 있습니다.</p>
 </article>
 
 <article class="item">
 <span class="num">BUSINESS 03</span>
 <h3>이사 가전 일괄매입</h3>
-<p>이사를 준비하면서 여러 대의 가전제품을 정리해야 하는 경우 전체 품목을 함께 확인합니다. 제품별 견적과 방문 가능 일정을 협의하여 고객의 이사 계획에 맞는 정리 방법을 안내합니다.</p>
+<p>이사를 앞두고 냉장고와 세탁기, 건조기, 에어컨 등 여러 제품을 정리해야 하는 경우 전체 품목을 함께 확인합니다. 제품별 견적과 방문 가능 일정을 협의합니다.</p>
 </article>
 
 <article class="item">
 <span class="num">BUSINESS 04</span>
 <h3>신제품 교체 가전 매입</h3>
-<p>신제품을 구입하기 전에 기존 제품의 매입 가능 여부를 확인할 수 있습니다. 배송일과 기존 제품 사용 일정을 고려하여 거래 시점을 협의합니다.</p>
+<p>새로운 가전제품을 구입하기 전에 기존 제품의 매입 가능 여부를 알아볼 수 있습니다. 신제품 배송 일정과 기존 제품의 사용 기간을 고려하여 거래 시점을 협의합니다.</p>
 </article>
 
 <article class="item">
 <span class="num">BUSINESS 05</span>
 <h3>무료 사진견적 및 방문견적</h3>
-<p>가전제품 전체 사진과 모델명, 제조연도, 설치 상태를 전달해 주시면 사전 견적 상담을 진행합니다. 필요한 경우 방문견적 일정을 협의합니다.</p>
+<p>가전제품의 전체 사진과 모델명, 제조연도, 설치 상태를 전달해 주시면 무료 사전 견적 상담을 진행합니다. 제품과 지역에 따라 방문견적 가능 여부를 안내합니다.</p>
 </article>
 
 <article class="item">
 <span class="num">BUSINESS 06</span>
 <h3>거래 확정 후 현금 지급</h3>
-<p>제품 상태와 현장 조건을 확인하고 매입 금액을 고객과 협의합니다. 거래가 확정되면 합의된 지급 조건에 따라 매입 대금을 현금으로 지급합니다.</p>
+<p>제품 상태와 현장 조건을 확인하고 최종 매입 금액을 고객과 협의합니다. 거래가 확정되면 합의된 지급 조건에 따라 매입 대금을 현금으로 지급합니다.</p>
 </article>
 
 </div>
@@ -423,106 +675,145 @@ html{scroll-behavior:auto}
 
 <section>
 <div class="wrap">
+
 <p class="kicker">04 · PRODUCT SPECIALIZATION</p>
-<h2>전문 취급 가전제품</h2>
+
+<h2>중고가전 전문 취급 품목</h2>
+
+<p>가전제품은 같은 제조사의 제품이라도 모델과 용량, 제조연도, 사용 상태에 따라 중고 거래 조건이 달라질 수 있습니다.</p>
 
 <div class="grid">
 
 <article class="item">
-<h3>냉장고</h3>
-<p>삼성 비스포크, LG 디오스, 오브제컬렉션, 양문형 및 4도어 냉장고 등 가정용 냉장고 매입과 판매 상담을 진행합니다.</p>
+<h3>중고 냉장고 매입</h3>
+<p>삼성 비스포크, LG 디오스, 오브제컬렉션, 양문형 냉장고, 4도어 냉장고 등 가정용 냉장고의 매입 및 판매 상담을 진행합니다.</p>
 </article>
 
 <article class="item">
-<h3>세탁기</h3>
-<p>드럼세탁기와 통돌이세탁기의 용량, 모델, 세탁 및 탈수 상태와 설치 조건을 확인합니다.</p>
+<h3>중고 세탁기 매입</h3>
+<p>드럼세탁기와 통돌이세탁기의 용량, 제조연도, 모델명, 세탁 및 탈수 상태와 설치 환경을 확인합니다.</p>
 </article>
 
 <article class="item">
-<h3>건조기 · 워시타워</h3>
-<p>의류건조기와 세탁건조기 일체형 제품, 직렬 설치 제품의 구조와 이동 조건을 확인하여 상담합니다.</p>
+<h3>중고 건조기 · 워시타워 매입</h3>
+<p>의류건조기와 세탁건조기 일체형 제품, 직렬 설치 제품의 구조와 분리 및 이동 조건을 확인하여 상담합니다.</p>
 </article>
 
 <article class="item">
-<h3>에어컨</h3>
-<p>스탠드형, 벽걸이형, 투인원 에어컨의 실내기 및 실외기 정보와 설치 환경을 확인합니다.</p>
+<h3>중고 에어컨 매입</h3>
+<p>스탠드형 에어컨, 벽걸이형 에어컨, 투인원 에어컨의 실내기와 실외기 정보, 설치 환경을 확인합니다.</p>
 </article>
 
 <article class="item">
-<h3>TV</h3>
-<p>LED, OLED, QLED TV의 화면 크기와 제조연도, 세부 모델, 화면 상태를 확인합니다.</p>
+<h3>중고 TV 매입</h3>
+<p>LED, OLED, QLED TV의 화면 크기와 제조연도, 세부 모델, 화면 및 정상 작동 상태를 확인합니다.</p>
 </article>
 
 <article class="item">
-<h3>가정용 가전 일괄 상담</h3>
-<p>여러 제품을 동시에 정리하는 고객은 전체 품목의 사진과 모델 정보를 함께 준비해 주세요. 안마의자와 공기청정기는 취급 대상에서 제외합니다.</p>
+<h3>가정용 가전제품 일괄매입</h3>
+<p>여러 종류의 가전제품을 동시에 정리하는 경우 전체 품목의 사진과 모델 정보를 함께 준비해 주세요. 제품별 매입 가능 여부를 안내합니다.</p>
 </article>
 
 </div>
+
+<div class="note">
+<p><strong>전문 취급 품목 안내</strong></p>
+<p>통합중고가전센터는 가정용 대형 가전제품을 중심으로 상담하며 안마의자와 공기청정기는 취급 대상에서 제외합니다.</p>
+</div>
+
 </div>
 </section>
 
 <section>
 <div class="wrap">
+
 <p class="kicker">05 · CUSTOMER FIRST</p>
-<h2>고객의 생활을 먼저 생각합니다.</h2>
+
+<h2>이사 및 신제품 교체 가전 일괄매입</h2>
+
+<div class="rule"></div>
 
 <p>이사를 준비하는 가정에서는 냉장고와 세탁기를 언제까지 사용해야 할지 고민하게 됩니다. 신제품을 구입하는 고객에게는 기존 제품과 새로운 제품의 교체 시점도 중요한 문제입니다.</p>
 
-<p>새 냉장고가 들어오는 날까지 기존 냉장고를 사용해야 하는 고객과 이삿날 집 안의 모든 가전을 정리해야 하는 고객은 서로 다른 상담이 필요합니다.</p>
+<p>새 냉장고가 들어오는 날까지 기존 냉장고를 사용해야 하는 고객과 이삿날 집 안의 여러 가전제품을 정리해야 하는 고객은 서로 다른 상담이 필요합니다.</p>
 
-<p>통합중고가전센터는 이러한 상황을 고려하여 제품의 거래 가능 여부와 방문 일정을 안내합니다. 제품의 매입 가격뿐 아니라 고객이 정리 과정에서 확인해야 하는 조건도 함께 상담합니다.</p>
+<p>통합중고가전센터는 고객의 생활 일정과 제품의 설치 환경을 함께 고려합니다. 여러 제품을 정리해야 하는 경우에는 품목별로 상담하여 일괄매입 가능 여부를 확인합니다.</p>
 
-<p>특히 에어컨이나 직렬 설치된 세탁기와 건조기처럼 전문적인 분리 작업이 필요한 제품은 설치 상태를 먼저 확인합니다. 대형 냉장고의 이동 공간과 엘리베이터 이용 조건도 사전에 확인할 수 있습니다.</p>
+<p>특히 에어컨이나 직렬 설치된 세탁기와 건조기는 분리 작업이 필요한 제품입니다. 대형 냉장고의 경우 출입문과 이동 공간, 엘리베이터 이용 조건도 사전에 확인하는 것이 좋습니다.</p>
 
-<div class="note">
-<p><strong>견적 및 현금 지급 안내</strong></p>
-<p>사진견적은 사전 상담이며 최종 매입 금액은 실제 제품 상태와 현장 조건에 따라 달라질 수 있습니다. 최종 금액과 지급 시점을 확인하고 거래가 확정된 경우 합의된 조건에 따라 현금 지급을 진행합니다.</p>
+<p>제품의 매입 가능 여부를 미리 확인하면 이사 준비와 신제품 교체 일정을 계획하는 데 도움이 될 수 있습니다.</p>
+
+<div class="statement">
+고객의 생활 일정과 가전제품의 특성을 함께 고려하는 중고가전 전문 상담을 지향합니다.
 </div>
+
 </div>
 </section>
 
 <section>
 <div class="wrap">
+
 <p class="kicker">06 · CONSULTATION PROCESS</p>
+
 <h2>중고가전 매입 진행절차</h2>
+
+<p>처음 중고가전을 판매하는 고객도 거래 과정을 이해할 수 있도록 상담부터 최종 거래까지 필요한 절차를 안내합니다.</p>
 
 <ol class="steps">
 
 <li>
-<strong>상담 접수</strong><br>
-거주 지역과 정리할 가전제품의 종류를 알려주세요.
+<strong>중고가전 상담 접수</strong><br>
+거주 지역과 정리할 가전제품의 종류, 희망 일정을 알려주세요.
 </li>
 
 <li>
-<strong>제품 정보 확인</strong><br>
-전체 사진과 모델명, 제조연도 및 정상 작동 여부를 확인합니다.
+<strong>제품 사진 및 모델 정보 확인</strong><br>
+제품의 전체 사진과 모델명, 제조연도, 정상 작동 여부를 확인합니다.
 </li>
 
 <li>
-<strong>견적 상담</strong><br>
-제품의 상태와 설치 환경을 고려하여 매입 가능 여부를 안내합니다.
+<strong>무료 사진견적 상담</strong><br>
+제품의 상태와 설치 환경을 고려하여 매입 가능 여부와 사전 견적을 안내합니다.
 </li>
 
 <li>
-<strong>방문 일정 협의</strong><br>
-이사 및 신제품 교체 일정에 맞춰 방문 가능 날짜를 확인합니다.
+<strong>방문 일정 및 거래 조건 협의</strong><br>
+이사 및 신제품 교체 일정에 맞추어 방문 가능 날짜와 필요한 작업 조건을 확인합니다.
 </li>
 
 <li>
-<strong>최종 거래 및 현금 지급</strong><br>
-현장 확인 후 합의된 거래 조건에 따라 매입과 대금 지급을 진행합니다.
+<strong>현장 확인 및 최종 거래</strong><br>
+실제 제품 상태를 확인하고 최종 매입 금액과 거래 조건을 협의합니다.
+</li>
+
+<li>
+<strong>매입 대금 현금 지급</strong><br>
+거래가 확정되면 합의된 조건에 따라 가전제품 매입과 대금 지급을 진행합니다.
 </li>
 
 </ol>
+
+<div class="note">
+<p><strong>무료견적 및 현금 지급 안내</strong></p>
+
+<p>사진견적은 무료 사전 상담입니다. 최종 매입 금액은 실제 제품 상태와 설치 환경, 현장 조건에 따라 달라질 수 있습니다.</p>
+
+<p>방문 가능 여부와 최종 거래 금액, 지급 시점을 확인한 후 고객과 합의된 조건에 따라 거래를 진행합니다.</p>
+</div>
+
 </div>
 </section>
+
 <section>
 <div class="wrap">
-<p class="kicker">07 · REGIONAL NETWORK</p>
-<h2>지역별 중고가전 매입 전문 홈페이지</h2>
 
-<p>통합중고가전센터에서 운영하는 지역별 전문 홈페이지입니다. 고객님의 거주 지역에 맞는 중고가전 매입 및 이사 가전 정리 정보를 확인하실 수 있습니다.</p>
+<p class="kicker">07 · REGIONAL NETWORK</p>
+
+<h2>지역별 중고가전 매입 안내</h2>
+
+<div class="rule"></div>
+
+<p>통합중고가전센터에서 운영하는 18개 지역별 전문 홈페이지입니다. 고객님의 거주 지역에 맞는 중고가전 매입 및 판매, 이사 가전 일괄정리, 신제품 교체 관련 정보를 확인하실 수 있습니다.</p>
 
 <div class="area-title">대전 사업 권역</div>
 
@@ -691,25 +982,31 @@ html{scroll-behavior:auto}
 </div>
 </article>
 
-<a class="official-link" href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/">
+<a class="official-link"
+href="https://nazsxc367958-arch.github.io/tonghap-used-appliance-center/">
 통합중고가전센터 전문 서비스 홈페이지 ›
 </a>
+
 </div>
 </section>
 
 <section>
 <div class="wrap">
+
 <p class="kicker">08 · CUSTOMER FAQ</p>
-<h2>고객님이 자주 문의하시는 내용</h2>
+
+<h2>중고가전 매입 자주 묻는 질문</h2>
+
+<div class="rule"></div>
 
 <article class="faq">
-<h3>Q. 매입 대금은 현금으로 받을 수 있나요?</h3>
-<p>제품 상태를 확인하고 최종 매입 금액과 지급 조건을 협의합니다. 거래가 확정되면 합의된 조건에 따라 현금 지급을 진행합니다.</p>
+<h3>Q. 중고가전 매입 대금은 현금으로 받을 수 있나요?</h3>
+<p>제품 상태와 현장 조건을 확인하고 최종 매입 금액과 지급 조건을 협의합니다. 거래가 확정되면 합의된 조건에 따라 현금 지급을 진행합니다.</p>
 </article>
 
 <article class="faq">
-<h3>Q. 가전제품 한 대도 매입 상담이 가능한가요?</h3>
-<p>한 가지 품목부터 여러 종류의 가전제품까지 상담 가능합니다. 제품 정보와 지역을 알려주시면 거래 가능 여부를 확인합니다.</p>
+<h3>Q. 냉장고 한 대도 매입 상담이 가능한가요?</h3>
+<p>한 가지 품목부터 여러 종류의 가전제품까지 상담 가능합니다. 제품의 사진과 모델명, 제조연도, 거주 지역을 알려주시면 매입 가능 여부를 확인합니다.</p>
 </article>
 
 <article class="faq">
@@ -718,13 +1015,13 @@ html{scroll-behavior:auto}
 </article>
 
 <article class="faq">
-<h3>Q. 사진견적은 무료인가요?</h3>
-<p>제품 사진과 모델명을 통한 사전 견적 상담은 무료입니다. 최종 견적은 실제 제품 상태와 설치 조건에 따라 달라질 수 있습니다.</p>
+<h3>Q. 중고가전 사진견적은 무료인가요?</h3>
+<p>제품 사진과 모델명을 통한 사전 견적 상담은 무료입니다. 최종 견적은 실제 제품 상태와 설치 환경에 따라 달라질 수 있습니다.</p>
 </article>
 
 <article class="faq">
-<h3>Q. 설치된 에어컨도 상담할 수 있나요?</h3>
-<p>실내기와 실외기의 모델 및 설치 위치를 확인하여 안전한 분리와 매입 가능 여부를 검토합니다.</p>
+<h3>Q. 설치된 에어컨도 매입 상담이 가능한가요?</h3>
+<p>실내기와 실외기의 모델 및 설치 위치를 확인하여 안전한 분리 작업과 매입 가능 여부를 검토합니다.</p>
 </article>
 
 <article class="faq">
@@ -737,18 +1034,32 @@ html{scroll-behavior:auto}
 
 <section>
 <div class="wrap">
-<p class="kicker">09 · RESPONSIBLE REUSE</p>
-<h2>재사용과 올바른 폐가전 처리</h2>
 
-<p>재사용이 가능한 가전제품은 새로운 사용자를 만날 수 있도록 매입과 판매 가능 여부를 확인합니다. 정상적인 사용이 어렵거나 매입 대상에 해당하지 않는 제품은 공식 폐가전 수거 서비스를 이용할 수 있는지 확인하시기 바랍니다.</p>
+<p class="kicker">09 · RESPONSIBLE REUSE</p>
+
+<h2>폐가전 무상방문수거 안내</h2>
+
+<p>재사용할 수 있는 가전제품은 중고 매입 가능 여부를 먼저 확인해 보시기 바랍니다. 정상적인 사용이 어렵거나 매입 대상에 해당하지 않는 제품은 공식 폐가전 무상방문수거 서비스를 이용할 수 있는지 확인하실 수 있습니다.</p>
 
 <div class="note">
+
 <p><strong>공식 폐가전 무상방문수거</strong></p>
-<p><a href="tel:15990903">1599-0903</a></p>
-<p>품목과 수량, 제품 상태 및 사전 철거 조건에 따라 접수 가능 여부가 달라집니다. 통합중고가전센터와 별도로 운영되는 서비스입니다.</p>
+
+<p>
+<a href="tel:15990903"
+style="font-size:23px;font-weight:900;text-decoration:none">
+1599-0903
+</a>
+</p>
+
+<p>품목과 수량, 제품 상태 및 사전 철거 조건에 따라 접수 가능 여부가 달라집니다. 해당 서비스는 통합중고가전센터와 별도로 운영됩니다.</p>
+
 </div>
 
-<a class="official-link" href="https://www.15990903.or.kr/" target="_blank" rel="noopener noreferrer">
+<a class="official-link"
+href="https://www.15990903.or.kr/"
+target="_blank"
+rel="noopener noreferrer">
 폐가전 무상방문수거 공식 홈페이지 ↗
 </a>
 
@@ -757,14 +1068,19 @@ html{scroll-behavior:auto}
 
 <div class="band">
 <div class="wrap">
+
 <p class="kicker">10 · OUR COMMITMENT</p>
+
 <h2>고객과 함께 만들어가는 새로운 가치</h2>
 
-<p>좋은 제품을 오래 사용하는 것과 필요한 순간에 적절하게 정리하는 것은 모두 소중한 생활의 선택입니다.</p>
+<p>좋은 가전제품을 오래 사용하는 것과 필요한 순간에 적절하게 정리하는 것은 모두 소중한 생활의 선택입니다.</p>
 
-<p>통합중고가전센터는 고객의 선택을 존중하며 중고가전 거래에 필요한 정보를 성실하게 전달하겠습니다. 제품의 가치를 확인하는 순간부터 거래를 마무리하는 과정까지 고객의 입장에서 생각하겠습니다.</p>
+<p>통합중고가전센터는 고객의 선택을 존중하며 중고가전 매입 및 판매에 필요한 정보를 성실하게 전달하겠습니다.</p>
 
-<p>공식 홈페이지를 방문해 주셔서 감사합니다. 고객님의 새로운 생활에 건강과 행복이 함께하시기를 바랍니다.</p>
+<p>제품의 가치를 확인하는 순간부터 거래를 마무리하는 과정까지 고객의 입장에서 생각하고 신뢰를 바탕으로 상담하겠습니다.</p>
+
+<p>공식 홈페이지를 방문해 주신 모든 분께 진심으로 감사드립니다. 고객님의 새로운 생활에 건강과 행복이 함께하시기를 바랍니다.</p>
+
 </div>
 </div>
 
@@ -772,64 +1088,148 @@ html{scroll-behavior:auto}
 
 <footer>
 <div class="wrap">
-<p class="kicker">EVER KOREA · OFFICIAL CHANNELS</p>
+
+<p class="kicker">OFFICIAL CHANNELS</p>
+
 <h2>통합중고가전센터 공식 SNS</h2>
 
 <nav class="social" aria-label="공식 SNS 채널">
 
-<a href="https://m.blog.naver.com/kimsuyoung0118" target="_blank" rel="noopener noreferrer">
-<svg viewBox="0 0 24 24" aria-hidden="true">
-<rect width="24" height="24" rx="5" fill="#03c75a"/>
-<path fill="#fff" d="M6 6h4l4.3 6V6H18v12h-4l-4.3-6V18H6z"/>
+<a href="https://m.blog.naver.com/kimsuyoung0118"
+target="_blank"
+rel="noopener noreferrer">
+
+<svg viewBox="0 0 32 32" aria-hidden="true">
+<rect width="32" height="32" rx="7" fill="#03c75a"/>
+<path fill="#fff" d="M5 6h22v18H17l-5 5v-5H5z"/>
+<text x="16" y="18.5"
+font-size="9"
+font-family="Arial,sans-serif"
+font-weight="900"
+text-anchor="middle"
+fill="#03c75a">blog</text>
 </svg>
+
 네이버 블로그
 </a>
 
-<a href="https://naver.me/GtYTKGOO" target="_blank" rel="noopener noreferrer">
-<svg viewBox="0 0 24 24" aria-hidden="true">
-<rect width="24" height="24" rx="6" fill="#03c75a"/>
-<path fill="#fff" d="M8 5l10 7-10 7z"/>
+<a href="https://naver.me/GtYTKGOO"
+target="_blank"
+rel="noopener noreferrer">
+
+<svg viewBox="0 0 32 32" aria-hidden="true">
+<rect width="32" height="32" rx="7" fill="#03c75a"/>
+<path d="M12 5h9l-6 11h7L11 28l4-11H8z"
+fill="#fff"
+stroke-linejoin="round"/>
 </svg>
+
 네이버 클립
 </a>
 
-<a href="https://www.instagram.com/technician_kim_pro_82/" target="_blank" rel="noopener noreferrer">
-<svg viewBox="0 0 24 24" aria-hidden="true">
+<a href="https://www.instagram.com/technician_kim_pro_82/"
+target="_blank"
+rel="noopener noreferrer">
+
+<svg viewBox="0 0 32 32" aria-hidden="true">
 <defs>
-<linearGradient id="igGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+<linearGradient id="igGradient"
+x1="0%" y1="100%"
+x2="100%" y2="0%">
 <stop stop-color="#feda75"/>
 <stop offset=".45" stop-color="#d62976"/>
 <stop offset="1" stop-color="#4f5bd5"/>
 </linearGradient>
 </defs>
-<rect width="24" height="24" rx="6" fill="url(#igGradient)"/>
-<rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="#fff" stroke-width="2"/>
-<circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" stroke-width="2"/>
-<circle cx="17" cy="7" r="1.2" fill="#fff"/>
+
+<rect width="32" height="32" rx="8"
+fill="url(#igGradient)"/>
+
+<rect x="6" y="6"
+width="20" height="20" rx="6"
+fill="none"
+stroke="#fff"
+stroke-width="2.4"/>
+
+<circle cx="16" cy="16" r="4.5"
+fill="none"
+stroke="#fff"
+stroke-width="2.4"/>
+
+<circle cx="22" cy="10" r="1.6"
+fill="#fff"/>
 </svg>
+
 인스타그램
 </a>
 
-<a href="https://www.youtube.com/channel/UCo3Bu9YAJvMjAS2i_94Z3fQ" target="_blank" rel="noopener noreferrer">
-<svg viewBox="0 0 24 24" aria-hidden="true">
-<rect x="1" y="4" width="22" height="16" rx="5" fill="#ff0033"/>
-<path d="M10 8l7 4-7 4z" fill="#fff"/>
+<a href="https://www.youtube.com/channel/UCo3Bu9YAJvMjAS2i_94Z3fQ"
+target="_blank"
+rel="noopener noreferrer">
+
+<svg viewBox="0 0 32 32" aria-hidden="true">
+<rect x="1" y="5"
+width="30" height="22"
+rx="7" fill="#ff0033"/>
+<path d="M13 10l10 6-10 6z" fill="#fff"/>
 </svg>
+
 유튜브
 </a>
 
 </nav>
 
 <div class="info">
-<div class="company">통합중고가전센터</div>
-<div>사업자 상호 : 에버코리아 · EVER KOREA</div>
-<div>사업자등록번호 : 403-46-00681</div>
-<div>대표전화</div>
+
+<div class="company">
+통합중고가전센터
+</div>
+
+<div class="company-en">
+EVER KOREA
+</div>
+
 <div>
-<a class="phone" href="tel:01088775951">
+사업자 상호 : 에버코리아
+</div>
+
+<div>
+사업자등록번호 : 403-46-00681
+</div>
+
+<div style="margin-top:20px">
+대표전화
+</div>
+
+<div>
+<a class="phone"
+href="tel:01088775951">
 010-8877-5951
 </a>
 </div>
+
+<div style="margin-top:15px">
+카카오톡 상담
+</div>
+
+<div>
+<a href="https://tonghap-used-center.github.io/tonghap-center/"
+style="color:#e6d3aa;font-weight:800;text-decoration:none">
+무료견적 홈페이지
+</a>
+</div>
+
+<div style="margin-top:15px">
+이메일
+</div>
+
+<div>
+<a class="email"
+href="mailto:kimsuyoung0118@naver.com">
+kimsuyoung0118@naver.com
+</a>
+</div>
+
 </div>
 
 <div class="copyright">
@@ -838,5 +1238,6 @@ Copyright &copy; EVER KOREA. All Rights Reserved.
 
 </div>
 </footer>
+
 </body>
 </html>
