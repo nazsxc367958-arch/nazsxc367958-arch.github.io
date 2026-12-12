@@ -126,42 +126,118 @@ img{
   box-shadow:0 0 35px #10283f18;
 }
 
-/* 상단 공식 센터명 */
-
-.brandbar{
-  background:linear-gradient(
-    120deg,
-    #091e31,
-    #193d5a
-  );
-  border-bottom:3px solid var(--gold);
-  padding:22px 10px;
-  text-align:center;
-}
-
-.brandbar h1{
-  margin:0;
-  color:#ffffff;
-  font-size:clamp(24px,7.3vw,43px);
-  line-height:1.4;
-  font-weight:900;
-  letter-spacing:-.055em;
-}
-
-/* 메인 사진 */
+/* 메인 히어로 */
 
 .hero{
+  position:relative;
+  width:100%;
   margin:0;
   padding:0;
+  min-height:430px;
+  overflow:hidden;
+  isolation:isolate;
   background:var(--navy);
 }
 
 .hero img{
+  position:absolute;
+  inset:0;
   display:block;
   width:100%;
-  height:auto;
-  aspect-ratio:3/4;
+  height:100%;
   object-fit:cover;
+  object-position:center;
+  z-index:0;
+}
+
+/* 사진 위 가독성 조절 */
+
+.hero::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  z-index:1;
+  background:linear-gradient(
+    180deg,
+    rgba(5,20,34,.22) 0%,
+    rgba(5,20,34,.65) 28%,
+    rgba(5,20,34,.67) 62%,
+    rgba(5,20,34,.35) 100%
+  );
+}
+
+/* 메인 사진 내부 제목 */
+
+.hero-content{
+  position:relative;
+  z-index:2;
+  min-height:clamp(430px,134vw,760px);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:40px 10px;
+  color:#ffffff;
+  text-align:center;
+}
+
+.hero-content h1{
+  width:100%;
+  margin:0 0 19px;
+  font-size:clamp(29px,10.1vw,68px);
+  line-height:1.35;
+  font-weight:900;
+  letter-spacing:-.065em;
+  text-shadow:0 3px 12px #00000070;
+  white-space:nowrap;
+}
+
+.hero-content h2{
+  margin:0 0 25px;
+  font-size:clamp(20px,5.9vw,38px);
+  line-height:1.5;
+  font-weight:800;
+  letter-spacing:-.045em;
+  color:#ffffff;
+  text-shadow:0 2px 8px #00000080;
+}
+
+/* 메인 사진 내부 지역명 */
+
+.hero-regions{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:8px;
+  margin:0;
+  padding:0;
+}
+
+.hero-regions span{
+  display:block;
+  font-size:clamp(13px,3.8vw,23px);
+  line-height:1.7;
+  font-weight:700;
+  letter-spacing:-.025em;
+  color:#ffffff;
+  text-shadow:0 2px 7px #00000090;
+}
+
+.hero-line{
+  width:64px;
+  height:3px;
+  background:var(--gold);
+  margin:25px auto 20px;
+}
+
+.hero-official{
+  margin:0;
+  color:#ffffff;
+  font-size:clamp(14px,4.1vw,24px);
+  line-height:1.6;
+  font-weight:800;
+  letter-spacing:-.035em;
+  text-shadow:0 2px 8px #00000080;
 }
 
 /* 무료견적 버튼 */
@@ -208,31 +284,10 @@ img{
   background:#245477;
 }
 
-/* 홈페이지 핵심 제목 */
-
-.intro-heading{
-  padding:24px 12px 20px;
-  text-align:center;
-}
-
-.intro-heading h2{
-  font-size:clamp(21px,6.2vw,35px);
-  line-height:1.5;
-  letter-spacing:-.055em;
-  color:var(--navy);
-  margin:0;
-}
-
-.intro-heading p{
-  margin:9px 0 0;
-  font-size:13px;
-  color:var(--muted);
-}
-
 /* 본문 공통 */
 
 main{
-  padding:0 clamp(10px,3vw,26px) 24px;
+  padding:16px clamp(10px,3vw,26px) 24px;
 }
 
 section{
@@ -667,10 +722,30 @@ footer{
 
 @media(min-width:760px){
 
+  .hero-content{
+    min-height:700px;
+    padding:60px 25px;
+  }
+
   .hero img{
-    max-height:850px;
-    object-fit:cover;
     object-position:center;
+  }
+
+  .hero-content h1{
+    margin-bottom:25px;
+  }
+
+  .hero-content h2{
+    margin-bottom:32px;
+  }
+
+  .hero-regions{
+    gap:12px;
+  }
+
+  .hero-line{
+    margin:32px auto 25px;
+    width:85px;
   }
 
   .grid{
@@ -710,6 +785,26 @@ footer{
 /* 소형 모바일 */
 
 @media(max-width:350px){
+
+  .hero-content{
+    padding:35px 8px;
+  }
+
+  .hero-content h1{
+    font-size:9.8vw;
+  }
+
+  .hero-content h2{
+    font-size:5.7vw;
+  }
+
+  .hero-regions span{
+    font-size:3.8vw;
+  }
+
+  .hero-official{
+    font-size:4vw;
+  }
 
   .grid{
     gap:7px;
@@ -757,23 +852,47 @@ footer{
 
 <div class="site">
 
-<header class="brandbar">
-
-<h1>통합중고가전센터</h1>
-
-</header>
-
-<div class="hero">
+<header class="hero">
 
 <img
 src="file_0000000081f882099125c038b3f17414.png"
 alt="냉장고 세탁기 건조기 등 다양한 가전제품이 전시된 대형 매장 예시 이미지"
-width="1056"
-height="1408"
 fetchpriority="high"
 decoding="async">
 
+<div class="hero-content">
+
+<h1>통합중고가전센터</h1>
+
+<h2>중고가전 매입 전문센터</h2>
+
+<div class="hero-regions">
+
+<span>대구 · 부산 · 울산 · 창원</span>
+
+<span>김해 · 양산 · 경산 · 현풍</span>
+
+<span>구미 · 김천 · 안동 · 포항</span>
+
+<span>경주 · 대전 · 진주 · 사천</span>
+
+<span>거제 · 통영</span>
+
 </div>
+
+<div class="hero-line"
+aria-hidden="true"></div>
+
+<p class="hero-official">
+
+통합중고가전센터 공식 홈페이지
+
+</p>
+
+</div>
+
+</header>
+
 
 <div class="quote">
 
@@ -792,16 +911,8 @@ decoding="async">
 
 </div>
 
-<div class="intro-heading">
-
-<h2>중고가전 매입 전문센터</h2>
-
-<p>중고가전 매입 · 가전제품 일괄정리 · 무료견적 상담</p>
-
-</div>
-
 <main>
-<section id="about">
+  <section id="about">
 
 <span class="label">01 / ABOUT US</span>
 
@@ -2128,4 +2239,4 @@ ALL RIGHTS RESERVED.
 </div>
 
 </body>
-</html>
+  </html>
