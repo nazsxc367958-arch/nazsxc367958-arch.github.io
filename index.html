@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
-<title>통합중고가전센터 | 중고가전 매입 전문센터</title>
+<title>통합중고가전센터 | 가정용 중고가전 매입 및 일괄정리 전문센터</title>
 
-<meta name="description" content="통합중고가전센터는 대구 부산 울산 창원 김해 양산 경산 현풍 구미 김천 안동 포항 경주 대전 진주 사천 거제 통영 지역의 냉장고 세탁기 건조기 에어컨 TV 중고가전 매입 및 가전제품 일괄정리 전문센터입니다. 사진접수 무료견적 상담을 안내합니다.">
+<meta name="description" content="통합중고가전센터는 가정용 냉장고 김치냉장고 세탁기 건조기 워시타워 에어컨 TV 매입과 이사 및 신제품 교체에 따른 가전제품 일괄정리를 안내하는 전문센터입니다.">
 
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#10283f">
@@ -16,8 +16,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="통합중고가전센터">
-<meta property="og:title" content="통합중고가전센터 | 중고가전 매입 전문센터">
-<meta property="og:description" content="냉장고 세탁기 건조기 에어컨 TV 중고가전 매입 및 가전제품 일괄정리 무료견적 상담">
+<meta property="og:title" content="통합중고가전센터 | 가정용 중고가전 매입 및 일괄정리 전문센터">
+<meta property="og:description" content="가정용 중고가전 매입과 신제품 교체 및 이사에 따른 가전제품 정리 전문 상담">
 <meta property="og:url" content="https://nazsxc367958-arch.github.io/">
 <meta property="og:image" content="https://nazsxc367958-arch.github.io/file_0000000081f882099125c038b3f17414.png">
 <meta property="og:image:alt" content="다양한 가전제품이 전시된 대형 매장 예시 이미지">
@@ -34,6 +34,16 @@
       "inLanguage":"ko-KR",
       "publisher":{
         "@id":"https://nazsxc367958-arch.github.io/#organization"
+      }
+    },
+    {
+      "@type":"WebPage",
+      "@id":"https://nazsxc367958-arch.github.io/#webpage",
+      "url":"https://nazsxc367958-arch.github.io/",
+      "name":"통합중고가전센터 | 가정용 중고가전 매입 및 일괄정리 전문센터",
+      "inLanguage":"ko-KR",
+      "isPartOf":{
+        "@id":"https://nazsxc367958-arch.github.io/#website"
       },
       "about":{
         "@id":"https://nazsxc367958-arch.github.io/#service"
@@ -47,13 +57,20 @@
       "url":"https://nazsxc367958-arch.github.io/",
       "image":"https://nazsxc367958-arch.github.io/file_0000000081f882099125c038b3f17414.png",
       "telephone":"+82-10-8877-5951",
-      "email":"kimsuyoung0118@naver.com"
+      "email":"kimsuyoung0118@naver.com",
+      "sameAs":[
+        "https://m.blog.naver.com/kimsuyoung0118",
+        "https://naver.me/GtYTKGOO",
+        "https://www.instagram.com/technician_kim_pro_82/",
+        "https://www.youtube.com/channel/UCo3Bu9YAJvMjAS2i_94Z3fQ"
+      ]
     },
     {
       "@type":"Service",
       "@id":"https://nazsxc367958-arch.github.io/#service",
-      "name":"중고가전 매입 및 가전제품 일괄정리",
-      "serviceType":"중고가전 매입 상담",
+      "name":"가정용 중고가전 매입 및 일괄정리",
+      "serviceType":"중고가전 매입 전문 상담",
+      "url":"https://nazsxc367958-arch.github.io/",
       "provider":{
         "@id":"https://nazsxc367958-arch.github.io/#organization"
       },
@@ -90,6 +107,7 @@
 
 html{
   scroll-behavior:smooth;
+  -webkit-text-size-adjust:100%;
 }
 
 body{
@@ -101,11 +119,11 @@ body{
   line-height:1.9;
   word-break:keep-all;
   overflow-wrap:break-word;
-  -webkit-text-size-adjust:100%;
 }
 
 a{
   color:inherit;
+  text-decoration:none;
 }
 
 a:focus-visible,
@@ -115,6 +133,7 @@ summary:focus-visible{
 }
 
 img{
+  display:block;
   max-width:100%;
 }
 
@@ -126,7 +145,7 @@ img{
   box-shadow:0 0 35px #10283f18;
 }
 
-/* 메인 히어로 */
+/* 메인 사진 */
 
 .hero{
   position:relative;
@@ -150,13 +169,12 @@ img{
   z-index:0;
 }
 
-/* 사진 위 가독성 조절 */
-
 .hero::after{
   content:'';
   position:absolute;
   inset:0;
   z-index:1;
+  pointer-events:none;
   background:linear-gradient(
     180deg,
     rgba(5,20,34,.22) 0%,
@@ -165,8 +183,6 @@ img{
     rgba(5,20,34,.35) 100%
   );
 }
-
-/* 메인 사진 내부 제목 */
 
 .hero-content{
   position:relative;
@@ -199,6 +215,16 @@ img{
   font-weight:800;
   letter-spacing:-.045em;
   color:#ffffff;
+  text-shadow:0 2px 8px #00000080;
+}
+
+.hero-message{
+  margin:0 0 25px;
+  color:#ffffff;
+  font-size:clamp(14px,4.1vw,24px);
+  font-weight:700;
+  line-height:1.8;
+  letter-spacing:-.035em;
   text-shadow:0 2px 8px #00000080;
 }
 
@@ -316,7 +342,7 @@ section.soft{
   margin:0 0 10px;
 }
 
-.label:after{
+.label::after{
   content:'';
   display:block;
   width:38px;
@@ -370,12 +396,13 @@ p:last-child{
 }
 
 .message p{
+  margin:0;
   color:#193b56;
   font-weight:700;
   font-size:16px;
 }
 
-/* 서비스 및 품목 카드 */
+/* 정보 안내 카드 */
 
 .grid{
   display:grid;
@@ -408,9 +435,10 @@ p:last-child{
 }
 
 .service svg{
+  display:block;
   width:37px;
   height:37px;
-  margin-bottom:12px;
+  margin:0 auto 12px;
   stroke:var(--blue);
   fill:none;
   stroke-width:1.7;
@@ -487,42 +515,32 @@ p:last-child{
   color:var(--muted);
 }
 
-/* 지역별 홈페이지 */
+/* 상담 가능 지역 안내 */
+/* 지역별 홈페이지 연결 링크 없음 */
 
-.region{
+.area-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:9px;
+  margin:22px 0;
+}
+
+.area-name{
   display:flex;
-  flex-direction:column;
-  text-decoration:none;
-  transition:background .15s ease;
-}
-
-.region h3{
-  font-size:16px;
-  color:#173e60;
-}
-
-.region p{
-  margin-bottom:15px;
-}
-
-.region:hover,
-.region:active{
-  background:#d5e3ee;
-  border-color:#245477;
-}
-
-.region-link{
-  display:block;
-  margin-top:auto;
-  padding-top:11px;
-  border-top:1px solid #bfcedb;
-  color:#245477;
+  align-items:center;
+  justify-content:center;
+  min-height:48px;
+  padding:10px 5px;
+  background:#f4f8fb;
+  border:1px solid var(--line);
+  border-radius:8px;
+  color:var(--navy);
   text-align:center;
-  font-size:12px;
+  font-size:15px;
   font-weight:800;
 }
 
-/* Q&A */
+/* 고객 질문과 답변 */
 
 details{
   margin-bottom:11px;
@@ -639,8 +657,8 @@ footer{
 }
 
 .sns-icon svg{
-  width:24px;
-  height:24px;
+  width:28px;
+  height:28px;
 }
 
 .sns-blog{
@@ -648,7 +666,7 @@ footer{
 }
 
 .sns-clip{
-  background:#00bfa5;
+  background:#ffffff;
 }
 
 .sns-instagram{
@@ -699,6 +717,7 @@ footer{
 }
 
 .business a{
+  color:#ffffff;
   text-decoration:none;
 }
 
@@ -727,10 +746,6 @@ footer{
     padding:60px 25px;
   }
 
-  .hero img{
-    object-position:center;
-  }
-
   .hero-content h1{
     margin-bottom:25px;
   }
@@ -754,6 +769,10 @@ footer{
 
   .services{
     grid-template-columns:repeat(4,minmax(0,1fr));
+  }
+
+  .area-grid{
+    grid-template-columns:repeat(6,minmax(0,1fr));
   }
 
   .item{
@@ -806,6 +825,10 @@ footer{
     font-size:4vw;
   }
 
+  .hero-message{
+    font-size:4vw;
+  }
+
   .grid{
     gap:7px;
   }
@@ -814,8 +837,12 @@ footer{
     padding:15px 10px;
   }
 
-  .region h3{
-    font-size:14px;
+  .area-grid{
+    gap:6px;
+  }
+
+  .area-name{
+    font-size:13px;
   }
 
   .sns-grid{
@@ -829,6 +856,11 @@ footer{
   .sns-icon{
     width:32px;
     height:32px;
+  }
+
+  .sns-icon svg{
+    width:24px;
+    height:24px;
   }
 
 }
@@ -864,9 +896,20 @@ decoding="async">
 
 <h1>통합중고가전센터</h1>
 
-<h2>중고가전 매입 전문센터</h2>
+<h2>
+가정용 중고가전 매입<br>
+가전제품 일괄정리 전문센터
+</h2>
 
-<div class="hero-regions">
+<p class="hero-message">
+
+이사 · 신제품 교체 · 살림 정리<br>
+소중한 가전제품의 가치를 확인하세요
+
+</p>
+
+<div class="hero-regions"
+aria-label="상담 가능 지역 18곳">
 
 <span>대구 · 부산 · 울산 · 창원</span>
 
@@ -893,16 +936,19 @@ aria-hidden="true"></div>
 
 </header>
 
-
 <div class="quote">
 
-<a href="https://tonghap-used-center.github.io/tonghap-center/">
+<a href="https://tonghap-used-center.github.io/tonghap-center/"
+aria-label="통합중고센터 무료견적 홈페이지 바로가기">
 
-<svg viewBox="0 0 24 24" aria-hidden="true">
+<svg viewBox="0 0 24 24"
+aria-hidden="true">
+
 <path d="M5 3h10l4 4v14H5z"/>
 <path d="M15 3v5h4"/>
 <path d="M8 12h8M8 16h8"/>
 <path d="M8 8h3"/>
+
 </svg>
 
 무료견적보기
@@ -912,12 +958,12 @@ aria-hidden="true"></div>
 </div>
 
 <main>
-  <section id="about">
+<section id="about">
 
 <span class="label">01 / ABOUT US</span>
 
-<h2>오랜 시간 함께한 가전제품,<br>
-그 안에 남아 있는 소중한 가치</h2>
+<h2>새로운 생활을 준비하는 순간<br>
+기존 가전제품은 어떻게 정리하시나요?</h2>
 
 <p class="greeting">
 안녕하세요.<br>
@@ -925,256 +971,117 @@ aria-hidden="true"></div>
 </p>
 
 <p>
-하루하루 바쁘게 살아가다 보면 어느 순간 집 안의 살림을 정리해야 하는 시기가 찾아옵니다.
+오늘도 각자의 자리에서 열심히 생활하고 계시는 고객님들께 따뜻한 인사를 전합니다.
 </p>
 
 <p>
-더 넓은 집으로 이사를 준비하는 분도 계시고, 생활비 부담으로 살림을 줄여야 하는 분도 계십니다. 자녀들이 독립하면서 부부만의 새로운 생활을 준비하거나 부모님께서 오랫동안 생활하셨던 집을 정리해야 하는 경우도 있습니다.
+가정에서 사용하는 가전제품은 한 번 구입하면 몇 년씩 함께 생활하는 소중한 살림입니다.
 </p>
 
 <p>
-저마다 살아가는 모습도 다르고 가전제품을 정리해야 하는 사정도 다르지만, 애써 장만했던 살림을 내보내야 한다는 아쉬운 마음만큼은 크게 다르지 않을 것입니다.
+하지만 결혼과 이사, 직장 이동, 가족 구성원의 변화처럼 새로운 생활을 준비하는 과정에서는 예상하지 못했던 가전제품 정리 문제가 생기기도 합니다.
 </p>
 
 <p>
-냉장고 하나를 구입하기 위해 여러 매장을 돌아다니고, 세탁기와 건조기를 장만하기 위해 몇 달 동안 생활비를 아껴가며 준비했던 기억도 있으실 텐데요.
+새로운 집의 주방에는 냉장고가 이미 설치되어 있고, 세탁실의 크기가 달라 기존 세탁기와 건조기를 가져가지 못하는 경우도 있습니다.
 </p>
 
 <p>
-막상 정리하려고 알아보면 생각했던 것보다 낮은 중고 가격에 속상하기도 하고, 아직 정상적으로 사용할 수 있는 제품을 폐기해야 한다는 이야기에 마음이 무거워지기도 합니다.
+신제품을 구입하고 싶지만 아직 사용한 지 얼마 되지 않은 기존 제품을 어떻게 처리해야 할지 고민하면서 교체를 미루시는 분들도 계십니다.
+</p>
+
+<p>
+직접 중고거래를 알아보더라도 구매자를 기다려야 하고, 무거운 가전제품의 운반과 설치 문제까지 해결해야 하니 생각보다 어려운 일이 많습니다.
 </p>
 
 <div class="message">
 
 <p>
-누군가에게는 정리해야 할 가전제품이지만, 또 다른 누군가에게는 새로운 생활을 시작하는 데 필요한 소중한 살림이 될 수 있습니다.
+새로운 가전제품을 구입하는 계획만큼 기존 가전제품을 어떻게 정리할 것인지도 중요합니다.
 </p>
 
 </div>
 
 <p>
-통합중고가전센터는 이러한 가전제품의 남은 가치를 확인하고, 고객님의 상황에 맞는 중고가전 매입과 가전제품 일괄정리 방법을 안내하는 전문센터입니다.
+통합중고가전센터는 고객님께서 사용하시던 가정용 중고가전의 매입 가능 여부를 확인하고 생활 일정에 맞는 가전제품 정리 방법을 안내합니다.
 </p>
 
 <p>
-단순히 제품을 가져가는 것에 그치지 않고 제조연도와 모델명, 사용 상태, 반출 환경 등을 살펴보며 합리적인 정리 방법을 함께 고민하겠습니다.
-</p>
-
-<p>
-새로운 시작을 준비하는 과정에서 가전제품 정리가 또 하나의 부담으로 남지 않도록 고객님의 입장에서 생각하겠습니다.
+제품을 무조건 처분하기보다는 현재의 중고 가치를 먼저 확인하고 고객님께서 충분히 검토하신 후 결정하실 수 있도록 상담하겠습니다.
 </p>
 
 </section>
 
 
-<section class="soft" id="service">
+<section class="soft" id="situations">
 
-<span class="label">02 / OUR BUSINESS</span>
+<span class="label">02 / LIFE &amp; CHANGE</span>
 
-<h2>고객의 생활 변화에 맞춘<br>
-전문 중고가전 매입 서비스</h2>
-
-<p>
-가전제품을 정리하는 일은 단순히 물건을 판매하는 것만으로 끝나지 않습니다. 사용해야 하는 마지막 날짜부터 새로운 제품의 배송 일정, 이사 날짜와 반출 환경까지 함께 고려해야 합니다.
-</p>
+<h2>생활의 변화에 따라 달라지는<br>
+가전제품 정리 계획</h2>
 
 <p>
-통합중고가전센터는 고객님의 생활 일정에 맞춰 다음과 같은 상담 서비스를 제공합니다.
-</p>
-
-<div class="grid services">
-
-<article class="item service">
-
-<svg viewBox="0 0 24 24" aria-hidden="true">
-<path d="M3 6h5l2-3h4l2 3h5v15H3z"/>
-<circle cx="12" cy="13" r="4"/>
-</svg>
-
-<h3>간편 사진접수</h3>
-
-<p>
-제품 전체 사진과 모델명으로 방문 전 매입 가능 여부 상담
-</p>
-
-</article>
-
-
-<article class="item service">
-
-<svg viewBox="0 0 24 24" aria-hidden="true">
-<path d="M2 4h13v13H2z"/>
-<path d="M15 9h4l3 4v4h-7"/>
-<circle cx="6" cy="19" r="2"/>
-<circle cx="18" cy="19" r="2"/>
-</svg>
-
-<h3>무료출장견적</h3>
-
-<p>
-매입 대상 제품과 방문 가능 지역 확인 후 출장 일정 협의
-</p>
-
-</article>
-
-
-<article class="item service">
-
-<svg viewBox="0 0 24 24" aria-hidden="true">
-<rect x="2" y="5" width="20" height="14" rx="2"/>
-<circle cx="12" cy="12" r="3"/>
-<path d="M5 9h1M18 15h1"/>
-</svg>
-
-<h3>현장 매입 정산</h3>
-
-<p>
-제품 상태 확인 및 최종 매입 금액 합의 후 거래 진행
-</p>
-
-</article>
-
-
-<article class="item service">
-
-<svg viewBox="0 0 24 24" aria-hidden="true">
-<path d="m3 7 9-5 9 5v10l-9 5-9-5z"/>
-<path d="m3 7 9 5 9-5M12 12v10"/>
-</svg>
-
-<h3>가전 일괄매입</h3>
-
-<p>
-냉장고부터 세탁기와 건조기까지 여러 가전제품 정리 상담
-</p>
-
-</article>
-
-</div>
-
-<div class="notice">
-무료출장견적은 매입 가능 품목과 출장 지역을 사전에 확인한 후 진행합니다. 별도의 분리 작업이나 특수 반출이 필요한 경우에는 작업 조건을 미리 협의합니다.
-</div>
-
-</section>
-
-
-<section id="products">
-
-<span class="label">03 / PRODUCTS</span>
-
-<h2>주요 중고가전 매입 품목</h2>
-
-<p>
-같은 종류의 가전제품이라도 제조연도와 모델, 용량, 관리 상태에 따라 중고 가치에는 차이가 있습니다.
-</p>
-
-<p>
-오래 사용했다는 이유만으로 먼저 폐기를 결정하기보다는 현재 제품의 상태와 매입 가능 여부를 확인해 보시기 바랍니다.
+가전제품을 판매하려는 이유는 고객님마다 다릅니다. 제품의 종류뿐 아니라 현재 생활환경과 앞으로의 일정도 함께 고려해야 합니다.
 </p>
 
 <div class="grid">
 
-
 <article class="item">
 
-<span class="product-number">PRODUCT 01</span>
-
-<h3>냉장고</h3>
+<h3>신제품 교체</h3>
 
 <p>
-일반형 냉장고, 양문형 냉장고, 4도어 냉장고의 용량과 냉각 상태, 외관 및 제조연도 확인
+새로운 냉장고와 세탁기, 건조기 등을 구입하기 전에 기존 제품의 매입 가능 여부를 확인해 보세요.
 </p>
 
 </article>
 
-
 <article class="item">
 
-<span class="product-number">PRODUCT 02</span>
-
-<h3>김치냉장고</h3>
+<h3>아파트 입주 및 이사</h3>
 
 <p>
-스탠드형 및 뚜껑형 김치냉장고의 모델명, 보관 용량, 내부 관리 상태 확인
+새로운 주거 공간의 설치 환경과 크기가 맞지 않아 가져가지 못하는 가전제품을 상담합니다.
 </p>
 
 </article>
 
-
 <article class="item">
 
-<span class="product-number">PRODUCT 03</span>
-
-<h3>세탁기</h3>
+<h3>가족 구성원의 변화</h3>
 
 <p>
-드럼세탁기와 통돌이세탁기의 세탁 용량, 작동 상태, 소음 및 탈수 기능 확인
+자녀의 독립이나 결혼으로 생활에 필요한 가전제품의 용량과 구성이 달라질 때 정리 상담을 진행합니다.
 </p>
 
 </article>
 
-
 <article class="item">
 
-<span class="product-number">PRODUCT 04</span>
-
-<h3>건조기</h3>
+<h3>부모님 댁 살림 정리</h3>
 
 <p>
-의류건조기의 제조연도, 건조 용량, 필터 관리 상태 및 정상 작동 여부 확인
+부모님께서 사용하시던 가전제품 중 매입 기준에 해당하는 품목의 정리 가능 여부를 확인합니다.
 </p>
 
 </article>
 
-
 <article class="item">
 
-<span class="product-number">PRODUCT 05</span>
-
-<h3>워시타워</h3>
+<h3>주거 공간 축소</h3>
 
 <p>
-세탁기와 건조기가 결합된 제품의 모델명, 구성 상태, 설치 및 반출 환경 확인
+작은 집으로 이사하면서 설치 공간이 부족해진 대형 가전제품의 매입을 상담합니다.
 </p>
 
 </article>
 
-
 <article class="item">
 
-<span class="product-number">PRODUCT 06</span>
-
-<h3>에어컨</h3>
+<h3>여러 가전제품 일괄정리</h3>
 
 <p>
-벽걸이형, 스탠드형, 멀티형 에어컨의 실내기와 실외기 구성 및 설치 환경 확인
-</p>
-
-</article>
-
-
-<article class="item">
-
-<span class="product-number">PRODUCT 07</span>
-
-<h3>TV</h3>
-
-<p>
-화면 크기, 제조연도, 모델명, 패널 손상 여부와 화면 출력 상태 확인
-</p>
-
-</article>
-
-
-<article class="item">
-
-<span class="product-number">PRODUCT 08</span>
-
-<h3>가전제품 일괄정리</h3>
-
-<p>
-이사, 신제품 교체, 살림 축소 및 주거 이전에 따른 여러 가전제품 매입 상담
+냉장고와 세탁기, 건조기, TV 등 여러 제품을 동시에 판매해야 하는 고객님께 일괄매입 상담을 안내합니다.
 </p>
 
 </article>
@@ -1183,67 +1090,277 @@ aria-hidden="true"></div>
 
 <div class="notice">
 
-제품의 매입 가능 여부와 견적은 제조연도, 모델명, 정상 작동 여부, 외관 상태, 중고 유통 수요 및 반출 환경에 따라 달라질 수 있습니다.
+가전제품의 매입 가능 여부는 제조연도와 모델명, 정상 작동 여부, 제품 상태 및 반출 환경을 확인한 후 안내합니다.
 
 </div>
 
 </section>
 
 
-<section class="soft" id="customer">
+<section id="standard">
 
-<span class="label">04 / CUSTOMER FIRST</span>
+<span class="label">03 / PURCHASE STANDARD</span>
 
-<h2>가전제품을 정리하는 이유는<br>
-사람마다 다릅니다</h2>
+<h2>중고가전 매입 상담 전<br>
+확인해야 하는 기본 기준</h2>
 
 <p>
-새로운 냉장고와 세탁기를 구입하고 싶어도 기존 제품을 어떻게 정리해야 할지 몰라 교체를 미루고 계시는 분들이 있습니다.
+중고가전제품은 정상적으로 작동한다고 해서 모든 제품이 매입 대상에 해당하는 것은 아닙니다.
 </p>
 
 <p>
-이사 날짜는 다가오는데 새로운 집에는 가전제품이 이미 설치되어 있어 사용하던 살림을 가져갈 수 없는 경우도 있습니다.
-</p>
-
-<p>
-또한 부모님 댁을 정리하면서 하나하나 손때 묻은 물건들을 살펴보다 보면 제품의 가격보다 그 안에 담겨 있는 추억 때문에 쉽게 결정을 내리지 못하기도 합니다.
-</p>
-
-<p>
-열심히 일해서 마련한 살림인데 막상 판매하려고 알아보니 생각처럼 되지 않아 답답하다는 마음도 충분히 이해합니다.
+제조연도와 제품별 중고 유통 수요, 관리 상태에 따라 매입 가능 여부가 달라지기 때문에 정확한 제품 정보를 확인하는 과정이 필요합니다.
 </p>
 
 <div class="message">
 
 <p>
-가전제품의 정리는 지난 생활을 마무리하고 새로운 일상을 준비하는 과정이기도 합니다.
+통합중고가전센터는 현재 연도 기준 제조연도 5년 이내의 가정용 가전제품을 매입 상담 대상으로 합니다.
+</p>
+
+</div>
+
+<div class="grid">
+
+<article class="item">
+
+<h3>제조연도</h3>
+
+<p>
+제품을 구입한 날짜와 실제 제조연도가 다를 수 있으므로 제조사 명판을 확인해 주세요.
+</p>
+
+</article>
+
+<article class="item">
+
+<h3>정상 작동 여부</h3>
+
+<p>
+냉각, 세탁, 건조, 냉방 등 제품의 주요 기능이 정상적으로 작동하는지 확인합니다.
+</p>
+
+</article>
+
+<article class="item">
+
+<h3>제품 관리 상태</h3>
+
+<p>
+외관 손상과 내부 오염, 주요 구성품의 분실 여부 등을 확인합니다.
+</p>
+
+</article>
+
+<article class="item">
+
+<h3>모델별 유통 수요</h3>
+
+<p>
+제조사와 모델명, 용량 및 현재 중고 유통 상황을 함께 검토합니다.
+</p>
+
+</article>
+
+</div>
+
+<div class="notice">
+
+제조연도 기준에 해당하더라도 제품 상태와 중고 유통 수요에 따라 매입이 어려울 수 있습니다.<br><br>
+
+안마의자와 공기청정기는 취급하지 않습니다.
+
+</div>
+
+</section>
+
+
+<section class="soft" id="products">
+
+<span class="label">04 / HOME APPLIANCES</span>
+
+<h2>가정에서 사용하는<br>
+주요 중고가전 매입 품목</h2>
+
+<p>
+가전제품마다 기능과 설치 방식이 다르기 때문에 매입 상담에 필요한 정보에도 차이가 있습니다.
+</p>
+
+<div class="grid">
+
+<article class="item">
+
+<span class="product-number">
+01 / REFRIGERATOR
+</span>
+
+<h3>냉장고</h3>
+
+<p>
+일반형, 양문형, 4도어 냉장고의 제조연도와 저장 용량, 냉각 기능 및 외관 상태를 확인합니다.
+</p>
+
+</article>
+
+<article class="item">
+
+<span class="product-number">
+02 / KIMCHI REFRIGERATOR
+</span>
+
+<h3>김치냉장고</h3>
+
+<p>
+스탠드형과 뚜껑형 제품의 모델명, 저장 용량 및 냉각 상태를 확인합니다.
+</p>
+
+</article>
+
+<article class="item">
+
+<span class="product-number">
+03 / WASHING MACHINE
+</span>
+
+<h3>세탁기</h3>
+
+<p>
+드럼세탁기와 통돌이세탁기의 세탁 용량, 작동 상태 및 주요 기능을 확인합니다.
+</p>
+
+</article>
+
+<article class="item">
+
+<span class="product-number">
+04 / CLOTHES DRYER
+</span>
+
+<h3>건조기</h3>
+
+<p>
+건조 용량과 제조연도, 필터 관리 상태 및 정상 작동 여부를 확인합니다.
+</p>
+
+</article>
+
+<article class="item">
+
+<span class="product-number">
+05 / WASH TOWER
+</span>
+
+<h3>워시타워</h3>
+
+<p>
+세탁기와 건조기의 구성, 모델명, 설치 위치 및 전문적인 분리 작업 조건을 확인합니다.
+</p>
+
+</article>
+
+<article class="item">
+
+<span class="product-number">
+06 / AIR CONDITIONER
+</span>
+
+<h3>에어컨</h3>
+
+<p>
+벽걸이형, 스탠드형, 멀티형 제품의 실내기와 실외기 구성 및 설치 환경을 확인합니다.
+</p>
+
+</article>
+
+<article class="item">
+
+<span class="product-number">
+07 / TELEVISION
+</span>
+
+<h3>TV</h3>
+
+<p>
+화면 크기와 모델명, 제조연도, 패널 손상 및 영상 출력 상태를 확인합니다.
+</p>
+
+</article>
+
+<article class="item">
+
+<span class="product-number">
+08 / TOTAL APPLIANCES
+</span>
+
+<h3>가전제품 일괄매입</h3>
+
+<p>
+이사와 신제품 교체 과정에서 발생하는 여러 가정용 가전제품의 매입 가능 여부를 상담합니다.
+</p>
+
+</article>
+
+</div>
+
+</section>
+
+
+<section id="schedule">
+
+<span class="label">05 / CUSTOMER SCHEDULE</span>
+
+<h2>가전제품을 마지막까지 사용하고<br>
+정리해야 하는 고객님께</h2>
+
+<p>
+이사를 앞두고 있다고 해서 냉장고와 세탁기를 미리 정리할 수 있는 것은 아닙니다.
+</p>
+
+<p>
+냉장고에는 가족들이 먹어야 할 음식이 남아 있고, 세탁기 역시 이사하기 전까지 사용해야 하는 생활필수품이기 때문입니다.
+</p>
+
+<p>
+신제품 교체를 준비하는 고객님도 기존 제품을 너무 일찍 판매하면 새로운 제품이 도착하기 전까지 생활에 불편함이 생길 수 있습니다.
+</p>
+
+<div class="message">
+
+<p>
+기존 제품의 마지막 사용 예정일과 새로운 제품의 배송 날짜를 함께 확인해 주세요.
 </p>
 
 </div>
 
 <p>
-그렇기에 통합중고가전센터는 고객님께서 처한 상황을 먼저 살펴보고, 제품을 판매할 수 있는지, 여러 제품을 함께 정리할 수 있는지, 희망하는 날짜에 방문이 가능한지 차근차근 안내하겠습니다.
+가전제품 매입 상담은 정리해야 하는 날짜가 확정되기 전에도 제품 정보를 통해 문의하실 수 있습니다.
 </p>
 
 <p>
-무조건적인 매입 약속보다는 실제 제품 상태를 기준으로 상담하고, 고객님께서 충분히 이해하고 결정하실 수 있도록 진행하겠습니다.
+제품의 매입 가능 여부를 먼저 확인한 뒤 고객님의 희망 일정과 방문 가능 날짜를 협의하는 것이 좋습니다.
 </p>
+
+<p>
+특히 여러 제품을 한꺼번에 정리해야 한다면 품목별 수량과 설치 환경을 함께 알려주시기 바랍니다.
+</p>
+
+<div class="notice">
+
+실제 방문 일정은 매입 대상 제품과 지역별 출장 가능 일정 및 작업 환경을 확인한 후 협의합니다.
+
+</div>
 
 </section>
 
 
-<section id="process">
+<section class="soft" id="process">
 
-<span class="label">05 / BUYING PROCESS</span>
+<span class="label">06 / BUYING PROCESS</span>
 
-<h2>중고가전 매입 진행 절차</h2>
-
-<p>
-처음 중고가전을 판매하시는 분도 어렵지 않게 상담받으실 수 있도록 진행 절차를 안내합니다.
-</p>
+<h2>복잡하지 않게 준비하는<br>
+중고가전 매입 상담 절차</h2>
 
 <ol class="steps">
-
 
 <li>
 
@@ -1251,16 +1368,15 @@ aria-hidden="true"></div>
 
 <div class="step-content">
 
-<h3>무료견적 상담 및 사진접수</h3>
+<h3>판매 희망 제품 확인</h3>
 
 <p>
-정리하려는 가전제품의 종류와 수량, 방문 희망 지역을 알려주시고 제품 사진을 준비해 주세요.
+정리하려는 가전제품의 종류와 수량, 현재 제품이 있는 지역을 알려주세요.
 </p>
 
 </div>
 
 </li>
-
 
 <li>
 
@@ -1268,16 +1384,15 @@ aria-hidden="true"></div>
 
 <div class="step-content">
 
-<h3>제품 정보 및 매입 가능 여부 확인</h3>
+<h3>제품 사진 및 제조사 명판 접수</h3>
 
 <p>
-제조연도, 모델명, 외관과 정상 작동 여부 등을 확인하여 매입 가능 여부와 사전 견적을 안내합니다.
+제품의 전체 사진과 모델명, 제조연도를 확인할 수 있는 명판 사진을 준비해 주세요.
 </p>
 
 </div>
 
 </li>
-
 
 <li>
 
@@ -1285,16 +1400,15 @@ aria-hidden="true"></div>
 
 <div class="step-content">
 
-<h3>방문 일정 및 반출 환경 확인</h3>
+<h3>매입 대상 및 사전견적 확인</h3>
 
 <p>
-이사 날짜와 제품 사용 일정, 설치 층수, 엘리베이터 유무 등을 확인하고 방문 가능 일정을 협의합니다.
+제조연도와 제품 상태, 중고 유통 수요 등을 검토하여 매입 가능 여부를 안내합니다.
 </p>
 
 </div>
 
 </li>
-
 
 <li>
 
@@ -1302,16 +1416,15 @@ aria-hidden="true"></div>
 
 <div class="step-content">
 
-<h3>현장 제품 확인 및 최종 견적</h3>
+<h3>정리 날짜와 방문 일정 협의</h3>
 
 <p>
-실제 제품의 상태와 반출 조건을 확인한 후 최종 매입 금액을 안내하고 고객님과 거래 조건을 협의합니다.
+제품의 마지막 사용 예정일과 고객님의 희망 날짜, 설치 및 반출 환경을 확인합니다.
 </p>
 
 </div>
 
 </li>
-
 
 <li>
 
@@ -1319,10 +1432,26 @@ aria-hidden="true"></div>
 
 <div class="step-content">
 
-<h3>매입 확정 및 현장 정산</h3>
+<h3>현장 확인 및 최종 금액 협의</h3>
 
 <p>
-최종 거래 조건에 합의한 후 매입 대금을 정산하고 협의된 가전제품의 반출을 진행합니다.
+실제 제품의 상태와 작업 조건을 확인하고 최종 매입 금액을 협의합니다.
+</p>
+
+</div>
+
+</li>
+
+<li>
+
+<span class="step-number">06</span>
+
+<div class="step-content">
+
+<h3>매입 확정 및 제품 반출</h3>
+
+<p>
+거래 조건에 합의한 후 매입 대금을 정산하고 협의된 제품의 반출을 진행합니다.
 </p>
 
 </div>
@@ -1334,81 +1463,75 @@ aria-hidden="true"></div>
 </section>
 
 
-<section class="soft" id="guide">
+<section id="guide">
 
-<span class="label">06 / CUSTOMER GUIDE</span>
+<span class="label">07 / PHOTO GUIDE</span>
 
-<h2>가전제품을 판매하기 전에<br>
-준비하면 좋은 사항</h2>
+<h2>사진견적을 준비하실 때<br>
+이렇게 촬영해 주세요</h2>
 
 <p>
-중고가전 매입 상담을 받을 때 제품에 대한 정보를 조금만 준비해 주시면 보다 원활하게 상담을 진행할 수 있습니다.
+정확한 제품 정보가 담긴 사진은 중고가전 매입 가능 여부를 확인하는 데 도움이 됩니다.
 </p>
 
 <div class="grid">
 
-
 <article class="item">
 
-<h3>제품 전체 사진</h3>
+<h3>제품 전체 모습</h3>
 
 <p>
-제품의 앞면과 전체적인 외관을 확인할 수 있도록 밝은 곳에서 촬영해 주세요.
+제품의 앞면과 측면이 잘 보이도록 밝은 곳에서 촬영해 주세요.
 </p>
 
 </article>
 
-
 <article class="item">
 
-<h3>모델명과 제조연도</h3>
+<h3>제조사 명판</h3>
 
 <p>
-제품 측면이나 뒷면에 부착된 제조사 정보 라벨을 촬영해 주세요.
+모델명과 제조연도가 표시된 제품 정보 라벨을 선명하게 촬영해 주세요.
 </p>
 
 </article>
 
-
 <article class="item">
 
-<h3>현재 작동 상태</h3>
+<h3>제품 내부 상태</h3>
 
 <p>
-정상적으로 사용 중인지, 고장이나 파손된 부분이 있는지 알려주세요.
+냉장고 내부와 세탁조 등 주요 부분의 관리 상태를 확인할 수 있도록 준비해 주세요.
 </p>
 
 </article>
 
-
 <article class="item">
 
-<h3>설치 및 반출 환경</h3>
+<h3>손상 및 기능 이상</h3>
 
 <p>
-설치된 층수와 엘리베이터 유무, 계단 및 출입문 환경을 알려주세요.
+외관의 흠집이나 파손, 작동 이상이 있다면 상담 과정에서 함께 알려주세요.
 </p>
 
 </article>
 
-
 <article class="item">
 
-<h3>희망 방문 날짜</h3>
+<h3>설치된 위치</h3>
 
 <p>
-이사 또는 신제품 배송 일정에 맞춰 기존 제품을 정리할 날짜를 확인해 주세요.
+제품이 설치된 공간과 출입문, 엘리베이터 등 반출 환경을 알려주세요.
 </p>
 
 </article>
 
-
 <article class="item">
 
-<h3>정리할 제품의 수량</h3>
+<h3>주요 구성품</h3>
 
 <p>
-여러 제품을 함께 판매하실 경우 전체 품목과 수량을 알려주세요.
+에어컨 실외기와 리모컨 등 제품별 주요 구성품의 보유 여부를 확인해 주세요.
 </p>
 
 </article>
@@ -1417,36 +1540,82 @@ aria-hidden="true"></div>
 
 <div class="notice">
 
-에어컨처럼 전문적인 분리 작업이 필요한 제품은 임의로 분리하지 마시고 설치 상태와 실외기 위치를 먼저 알려주시기 바랍니다.
+에어컨과 워시타워 등 전문적인 분리 작업이 필요한 제품은 직접 분리하지 마시고 설치된 상태에서 상담해 주세요.
 
 </div>
 
 </section>
 
 
-<section id="faq">
+<section class="soft" id="regions">
 
-<span class="label">07 / Q &amp; A</span>
+<span class="label">08 / SERVICE AREA</span>
 
-<h2>고객님들이 자주 묻는 질문</h2>
+<h2>통합중고가전센터<br>
+상담 가능 지역 안내</h2>
 
 <p>
-중고가전을 처음 판매하거나 여러 제품을 한꺼번에 정리할 때 궁금해하시는 내용을 안내합니다.
+대구와 경북, 부산과 울산, 경남 및 대전 지역을 중심으로 가정용 중고가전 매입과 가전제품 일괄정리 상담을 진행합니다.
 </p>
 
+<div class="area-grid"
+aria-label="중고가전 매입 상담 지역">
+
+<span class="area-name">대구</span>
+<span class="area-name">부산</span>
+<span class="area-name">울산</span>
+<span class="area-name">창원</span>
+<span class="area-name">김해</span>
+<span class="area-name">양산</span>
+<span class="area-name">경산</span>
+<span class="area-name">현풍</span>
+<span class="area-name">구미</span>
+<span class="area-name">김천</span>
+<span class="area-name">안동</span>
+<span class="area-name">포항</span>
+<span class="area-name">경주</span>
+<span class="area-name">대전</span>
+<span class="area-name">진주</span>
+<span class="area-name">사천</span>
+<span class="area-name">거제</span>
+<span class="area-name">통영</span>
+
+</div>
+
+<p>
+고객님께서 거주하시는 지역과 정리하려는 가전제품의 정보를 알려주시면 매입 가능 여부와 방문 일정을 확인하여 안내합니다.
+</p>
+
+<div class="notice">
+
+지역별 출장 가능 여부는 제품의 종류와 수량, 소재지, 반출 환경 및 희망 일정에 따라 달라질 수 있습니다.
+
+</div>
+
+</section>
+<section id="faq">
+
+<span class="label">09 / Q &amp; A</span>
+
+<h2>가전제품을 정리하기 전에<br>
+고객님께서 궁금해하시는 사항</h2>
+
+<p>
+중고가전 매입 상담을 처음 이용하시는 고객님께 도움이 될 수 있도록 주요 질문과 답변을 준비했습니다.
+</p>
 
 <details open>
 
 <summary>
 <span class="q-mark">Q.</span>
-중고가전 매입 가격은 어떻게 결정되나요?
+중고가전 매입 기준은 어떻게 되나요?
 </summary>
 
 <div class="answer">
 
 <span class="a-mark">A.</span>
 
-제품의 제조연도, 모델명, 용량, 외관, 정상 작동 여부와 중고 유통 수요 등을 종합적으로 확인합니다. 같은 종류의 제품이라도 관리 상태와 반출 조건에 따라 견적은 달라질 수 있습니다.
+현재 연도 기준 제조연도 5년 이내의 가정용 가전제품을 대상으로 상담합니다. 모델명과 정상 작동 여부, 관리 상태 및 중고 유통 수요를 확인한 후 매입 가능 여부를 안내합니다.
 
 </div>
 
@@ -1457,14 +1626,86 @@ aria-hidden="true"></div>
 
 <summary>
 <span class="q-mark">Q.</span>
-사진만으로도 견적 상담이 가능한가요?
+구입한 날짜와 제조연도가 다르면 어떻게 하나요?
 </summary>
 
 <div class="answer">
 
 <span class="a-mark">A.</span>
 
-제품 전체 사진과 모델명, 제조연도 정보를 통해 사전 상담이 가능합니다. 다만 최종 매입 금액은 실제 제품 상태와 반출 환경을 확인한 후 결정됩니다.
+매입 상담은 실제 제조연도를 기준으로 진행합니다. 제품에 부착된 제조사 명판을 촬영하여 보내주시면 확인에 도움이 됩니다.
+
+</div>
+
+</details>
+
+
+<details>
+
+<summary>
+<span class="q-mark">Q.</span>
+제품 한 대만 판매해도 상담이 가능한가요?
+</summary>
+
+<div class="answer">
+
+<span class="a-mark">A.</span>
+
+냉장고나 세탁기 등 개별 제품도 상담할 수 있습니다. 제품의 제조연도와 모델명, 소재지 및 방문 가능 여부를 확인한 후 안내합니다.
+
+</div>
+
+</details>
+
+
+<details>
+
+<summary>
+<span class="q-mark">Q.</span>
+여러 가전제품을 동시에 정리할 수 있나요?
+</summary>
+
+<div class="answer">
+
+<span class="a-mark">A.</span>
+
+매입 기준에 해당하는 냉장고, 김치냉장고, 세탁기, 건조기, 워시타워, 에어컨, TV 등의 일괄매입 상담이 가능합니다.
+
+</div>
+
+</details>
+
+
+<details>
+
+<summary>
+<span class="q-mark">Q.</span>
+이사 날짜가 정해지기 전에도 견적을 받을 수 있나요?
+</summary>
+
+<div class="answer">
+
+<span class="a-mark">A.</span>
+
+제품 사진과 제조사 명판을 통해 사전 상담이 가능합니다. 실제 방문 일정은 이사 날짜와 제품의 마지막 사용 예정일을 확인한 후 협의합니다.
+
+</div>
+
+</details>
+
+
+<details>
+
+<summary>
+<span class="q-mark">Q.</span>
+사진견적과 현장견적에 차이가 생길 수 있나요?
+</summary>
+
+<div class="answer">
+
+<span class="a-mark">A.</span>
+
+사진으로 확인하기 어려운 기능 이상이나 외관 손상, 설치 및 반출 환경에 따라 최종 매입 금액이 달라질 수 있습니다.
 
 </div>
 
@@ -1482,7 +1723,7 @@ aria-hidden="true"></div>
 
 <span class="a-mark">A.</span>
 
-매입 가능 품목과 방문 가능 지역을 사전에 확인한 후 무료출장견적을 안내합니다. 특수 반출이나 별도의 작업이 필요한 경우에는 관련 조건을 미리 협의합니다.
+매입 대상 제품과 출장 가능 지역을 확인한 후 무료출장견적을 안내합니다. 전문적인 분리 작업이나 특수 반출이 필요한 경우에는 관련 조건을 사전에 협의합니다.
 
 </div>
 
@@ -1493,14 +1734,14 @@ aria-hidden="true"></div>
 
 <summary>
 <span class="q-mark">Q.</span>
-냉장고와 세탁기 등 여러 제품을 한꺼번에 판매할 수 있나요?
+에어컨이나 워시타워를 미리 분리해야 하나요?
 </summary>
 
 <div class="answer">
 
 <span class="a-mark">A.</span>
 
-여러 가전제품의 일괄매입 상담이 가능합니다. 정리할 제품의 종류와 수량, 각각의 모델명 및 상태를 함께 알려주시면 상담에 도움이 됩니다.
+전문적인 분리 작업이 필요한 제품은 직접 분리하지 마시고 설치된 상태에서 상담해 주세요. 제품 구성과 설치 환경을 확인한 후 작업 조건을 안내합니다.
 
 </div>
 
@@ -1511,14 +1752,14 @@ aria-hidden="true"></div>
 
 <summary>
 <span class="q-mark">Q.</span>
-이사 날짜에 맞춰 가전제품을 정리할 수 있나요?
+안마의자와 공기청정기도 매입하나요?
 </summary>
 
 <div class="answer">
 
 <span class="a-mark">A.</span>
 
-지역별 방문 일정과 제품의 반출 환경을 확인한 후 희망 날짜에 맞춰 방문 가능 여부를 협의합니다. 이사 일정이 확정되었다면 미리 상담해 주시는 것이 좋습니다.
+통합중고가전센터는 안마의자와 공기청정기를 취급하지 않습니다.
 
 </div>
 
@@ -1529,397 +1770,49 @@ aria-hidden="true"></div>
 
 <summary>
 <span class="q-mark">Q.</span>
-신제품이 배송되기 전에 기존 가전을 판매할 수 있나요?
+매입 대금은 언제 정산하나요?
 </summary>
 
 <div class="answer">
 
 <span class="a-mark">A.</span>
 
-신제품 배송 예정일과 기존 제품의 마지막 사용 날짜를 알려주시면 매입 및 방문 가능 일정을 함께 확인할 수 있습니다.
+현장에서 제품 상태와 최종 매입 금액을 확인하고 고객님과 거래 조건에 합의한 후 협의된 방식으로 정산합니다.
 
 </div>
 
 </details>
-
-
-<details>
-
-<summary>
-<span class="q-mark">Q.</span>
-오래되거나 고장 난 가전제품도 매입하나요?
-</summary>
-
-<div class="answer">
-
-<span class="a-mark">A.</span>
-
-제조연도가 오래되었거나 정상 작동이 어려운 제품은 매입이 제한될 수 있습니다. 제품의 고장 증상과 상태를 먼저 알려주시면 매입 가능 여부를 확인해 드립니다.
-
-</div>
-
-</details>
-
-
-<details>
-
-<summary>
-<span class="q-mark">Q.</span>
-매입 대금은 언제 받을 수 있나요?
-</summary>
-
-<div class="answer">
-
-<span class="a-mark">A.</span>
-
-현장에서 제품 상태를 확인하고 최종 매입 금액에 합의한 후 거래가 확정되면 협의된 방식으로 매입 대금을 정산합니다.
-
-</div>
-
-</details>
-
-
-<details>
-
-<summary>
-<span class="q-mark">Q.</span>
-매입이 어려운 가전제품은 어떻게 처리해야 하나요?
-</summary>
-
-<div class="answer">
-
-<span class="a-mark">A.</span>
-
-매입이 어려운 제품은 폐가전 무상방문수거 서비스 또는 해당 지역의 대형폐기물 배출 방법을 확인해 보시기 바랍니다. 품목과 제품 상태에 따라 수거 조건이 달라질 수 있습니다.
-
-</div>
-
-</details>
-
-  </section>
-  <section class="soft" id="regions">
-
-<span class="label">08 / SERVICE AREA</span>
-
-<h2>지역별 중고가전 매입 안내</h2>
-
-<p>
-통합중고가전센터는 대구와 경북, 부산과 울산, 경남 및 대전 지역의 중고가전 매입 상담을 진행하고 있습니다.
-</p>
-
-<p>
-지역마다 주거 환경과 생활 여건이 다르고 고객님께서 가전제품을 정리해야 하는 이유도 다양합니다.
-</p>
-
-<p>
-해당 지역을 선택하시면 지역별 중고가전 매입 홈페이지에서 자세한 정보를 확인하실 수 있습니다.
-</p>
-
-<div class="grid">
-
-<a class="item region"
-href="/tonghap-used-appliance-center/대구중고가전.html">
-
-<h3>대구 중고가전 매입</h3>
-
-<p>
-아파트 입주와 신제품 교체를 준비하면서 기존에 사용하던 냉장고와 세탁기 등의 매입 가능 여부를 확인해 보세요.
-</p>
-
-<span class="region-link">대구 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/경산중고가전.html">
-
-<h3>경산 중고가전 매입</h3>
-
-<p>
-직장 이동과 주거 이전으로 가져가기 어려운 가전제품이 있다면 이사 일정에 맞춰 상담받아 보세요.
-</p>
-
-<span class="region-link">경산 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/현풍중고가전.html">
-
-<h3>현풍 중고가전 매입</h3>
-
-<p>
-달성군 현풍 지역의 입주 및 이사 과정에서 발생하는 기존 가전제품 정리와 매입 상담을 안내합니다.
-</p>
-
-<span class="region-link">현풍 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/구미중고가전.html">
-
-<h3>구미 중고가전 매입</h3>
-
-<p>
-직장과 생활 환경의 변화로 살림을 정리해야 할 때 여러 종류의 가전제품을 함께 상담하실 수 있습니다.
-</p>
-
-<span class="region-link">구미 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/김천중고가전.html">
-
-<h3>김천 중고가전 매입</h3>
-
-<p>
-새로운 주거 공간에 맞춰 가전제품의 크기와 구성을 바꾸실 때 기존 제품의 중고 가치를 알아보세요.
-</p>
-
-<span class="region-link">김천 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/안동중고가전.html">
-
-<h3>안동 중고가전 매입</h3>
-
-<p>
-오랫동안 생활했던 집을 정리하거나 부모님 댁의 가전제품을 정리해야 하는 경우 제품별 상담을 안내합니다.
-</p>
-
-<span class="region-link">안동 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/포항중고가전.html">
-
-<h3>포항 중고가전 매입</h3>
-
-<p>
-사용 중인 가전제품의 제조연도와 관리 상태를 확인하고 신제품 교체 전에 매입 가능 여부를 알아보세요.
-</p>
-
-<span class="region-link">포항 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/경주중고가전.html">
-
-<h3>경주 중고가전 매입</h3>
-
-<p>
-주거 이전이나 가족 구성원의 변화로 사용하지 않게 된 대형 가전제품의 정리 방법을 상담합니다.
-</p>
-
-<span class="region-link">경주 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/부산중고가전.html">
-
-<h3>부산 중고가전 매입</h3>
-
-<p>
-아파트와 주택의 다양한 반출 환경을 고려하여 냉장고, 세탁기, 건조기 등 가전제품 매입을 상담합니다.
-</p>
-
-<span class="region-link">부산 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/울산중고가전.html">
-
-<h3>울산 중고가전 매입</h3>
-
-<p>
-신제품을 장만하기 전에 기존 가전제품을 판매하고 싶으시다면 제품 사진과 교체 일정을 준비해 주세요.
-</p>
-
-<span class="region-link">울산 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/창원중고가전.html">
-
-<h3>창원 중고가전 매입</h3>
-
-<p>
-창원과 마산, 진해 지역에서 이사 또는 살림 축소로 정리해야 하는 가전제품의 매입 상담을 안내합니다.
-</p>
-
-<span class="region-link">창원 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/김해중고가전.html">
-
-<h3>김해 중고가전 매입</h3>
-
-<p>
-새로운 집에 이미 가전제품이 설치되어 있다면 가져가지 못하는 기존 제품의 매입 가능 여부를 확인해 보세요.
-</p>
-
-<span class="region-link">김해 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/양산중고가전.html">
-
-<h3>양산 중고가전 매입</h3>
-
-<p>
-입주와 이사 준비로 바쁜 시기에 냉장고와 세탁기, 워시타워 등의 정리 일정과 반출 조건을 상담합니다.
-</p>
-
-<span class="region-link">양산 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/진주중고가전.html">
-
-<h3>진주 중고가전 매입</h3>
-
-<p>
-자녀의 독립이나 가족의 생활 변화로 가전제품을 줄여야 한다면 사용하던 제품의 상태부터 확인해 보세요.
-</p>
-
-<span class="region-link">진주 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/사천중고가전.html">
-
-<h3>사천 중고가전 매입</h3>
-
-<p>
-근무지 변경과 타지역 이사를 준비하는 과정에서 운반하기 어려운 대형 가전제품의 매입 상담을 안내합니다.
-</p>
-
-<span class="region-link">사천 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/거제중고가전.html">
-
-<h3>거제 중고가전 매입</h3>
-
-<p>
-거주지 이동이나 생활 일정의 변화로 여러 가전제품을 동시에 정리해야 할 때 일괄매입 가능 여부를 상담합니다.
-</p>
-
-<span class="region-link">거제 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/통영중고가전.html">
-
-<h3>통영 중고가전 매입</h3>
-
-<p>
-오랫동안 사용하던 가전제품을 교체하거나 집 안의 불필요한 살림을 줄이는 과정에서 제품별 견적을 알아보세요.
-</p>
-
-<span class="region-link">통영 지역 홈페이지 →</span>
-
-</a>
-
-
-<a class="item region"
-href="/tonghap-used-appliance-center/대전중고가전.html">
-
-<h3>대전 중고가전 매입</h3>
-
-<p>
-주거 환경의 변화와 신제품 배송 일정에 맞춰 기존 가전제품의 매입 및 방문 가능 여부를 상담합니다.
-</p>
-
-<span class="region-link">대전 지역 홈페이지 →</span>
-
-</a>
-
-</div>
-
-<div class="notice">
-
-지역별 출장 가능 여부와 방문 일정은 제품의 종류, 수량 및 반출 환경에 따라 달라질 수 있으므로 사전 상담을 통해 확인해 주세요.
-
-</div>
-
-<a class="item region"
-href="/tonghap-used-appliance-center/"
-style="margin-top:16px;text-align:center">
-
-<h3>통합중고가전센터 지역별 종합 안내</h3>
-
-<p>
-지역별 중고가전 매입 및 판매에 관한 자세한 정보를 확인하실 수 있습니다.
-</p>
-
-<span class="region-link">지역별 종합 홈페이지 →</span>
-
-</a>
 
 </section>
 
 
-<section id="disposal">
+<section class="soft" id="recycling">
 
-<span class="label">09 / RECYCLING GUIDE</span>
+<span class="label">10 / RECYCLING GUIDE</span>
 
-<h2>매입이 어려운 가전제품도<br>
-올바른 정리 방법이 있습니다</h2>
+<h2>매입 대상에 해당하지 않는<br>
+가전제품의 올바른 정리 방법</h2>
 
 <p>
-모든 가전제품이 중고 거래로 이어지는 것은 아닙니다.
+오랫동안 사용했던 가전제품을 정리하려고 알아보다 보면 중고매입이 어렵다는 안내를 받으실 수도 있습니다.
 </p>
 
 <p>
-제조연도가 오래되었거나 주요 기능에 문제가 있는 제품, 부품이 분실되었거나 외관 손상이 심한 제품은 중고 유통이 어려울 수 있습니다.
+정상적으로 작동하는 제품이라도 제조연도가 매입 기준을 초과하거나 중고 유통 수요가 부족한 경우에는 거래가 어려울 수 있기 때문입니다.
 </p>
 
 <p>
-그렇다고 무조건 비용을 들여 폐기해야 하는 것은 아닙니다. 제품의 종류와 상태에 따라 폐가전 무상방문수거 서비스를 이용할 수 있는 경우도 있습니다.
+이러한 제품을 정리하기 위해 무조건 비용을 지불하기보다는 폐가전 무상방문수거 서비스를 이용할 수 있는지 먼저 알아보시기 바랍니다.
 </p>
 
 <div class="grid">
 
 <article class="item">
 
-<h3>중고가전 매입</h3>
+<h3>중고가전 매입 상담</h3>
 
 <p>
-재사용이 가능한 제품의 제조연도와 상태를 확인하여 중고 거래 가능 여부를 상담합니다.
+제조연도와 제품 상태가 매입 기준에 해당하는 가전제품은 중고매입 가능 여부를 확인합니다.
 </p>
 
 </article>
@@ -1927,31 +1820,37 @@ style="margin-top:16px;text-align:center">
 
 <article class="item">
 
-<h3>폐가전 무상수거</h3>
+<h3>폐가전 무상방문수거</h3>
 
 <p>
-매입이 어려운 제품은 폐가전 무상방문수거 서비스의 대상 품목과 수거 조건을 확인해 보세요.
+중고매입이 어려운 가전제품은 폐가전 무상방문수거 대상 품목과 배출 조건을 확인해 보시기 바랍니다.
 </p>
 
 </article>
 
 </div>
 
+
 <div class="notice">
 
-<strong>폐가전 무상방문수거 안내</strong>
+<strong>폐가전 무상방문수거 공식 안내</strong>
 
-<br>
+<br><br>
 
 대표전화 :
-<a href="tel:15990903">1599-0903</a>
+
+<a href="tel:15990903">
+1599-0903
+</a>
 
 <br>
 
 공식 홈페이지 :
+
 <a href="https://15990903.or.kr/"
 target="_blank"
-rel="noopener noreferrer">
+rel="noopener noreferrer"
+style="text-decoration:underline">
 
 폐가전 무상방문수거 서비스
 
@@ -1959,99 +1858,125 @@ rel="noopener noreferrer">
 
 <br><br>
 
-무상수거 가능 여부는 해당 기관의 품목별 수거 기준에 따라 결정됩니다.
+수거 가능 품목과 배출 조건, 방문 일정은 해당 기관의 운영 기준에 따라 결정됩니다.
 
 </div>
 
-<p style="margin-top:20px">
+<p style="margin-top:22px">
 
-사용 가능한 제품은 다시 활용하고, 재사용이 어려운 제품은 올바른 방법으로 배출하는 것이 가정의 경제적 부담을 줄이고 환경을 보호하는 데 도움이 됩니다.
+사용할 수 있는 제품은 다시 활용하고 재사용이 어려운 제품은 올바른 방법으로 배출하는 것이 불필요한 지출을 줄이고 환경을 보호하는 데 도움이 됩니다.
 
 </p>
 
 </section>
 
 
-<section class="soft" id="note">
+<section id="notice">
 
-<span class="label">10 / IMPORTANT NOTICE</span>
+<span class="label">11 / IMPORTANT NOTICE</span>
 
-<h2>고객님과의 신뢰를 위한<br>
-거래 안내사항</h2>
+<h2>정확한 제품 정보와<br>
+서로 이해할 수 있는 거래 조건</h2>
 
 <p>
-중고가전은 신제품과 달리 제품마다 사용 기간과 관리 상태가 다르기 때문에 모든 제품에 동일한 매입 기준을 적용하기 어렵습니다.
+중고가전 매입 금액은 처음 구입했던 가격만으로 결정되지 않습니다.
 </p>
 
 <p>
-사진을 통해 확인한 제품 정보와 실제 현장에서 확인한 제품 상태에 차이가 있는 경우 최종 견적이 달라질 수 있습니다.
+같은 제조사의 동일한 제품이라도 제조연도와 관리 상태, 정상 작동 여부 및 현재 중고 유통 수요에 따라 매입 가능 여부와 견적이 달라질 수 있습니다.
 </p>
 
 <p>
-설치된 에어컨이나 직렬 설치된 세탁기와 건조기처럼 분리 작업이 필요한 제품은 작업 가능 여부와 반출 조건을 사전에 협의해야 합니다.
+제품의 설치 위치와 이동 통로, 엘리베이터 유무 등 현장 작업 환경도 함께 확인해야 합니다.
 </p>
 
 <p>
-통합중고가전센터는 가정용 대형 가전제품을 중심으로 상담하며 안마의자와 공기청정기는 취급하지 않습니다.
-</p>
-
-<p>
-중고가전 판매를 알아보시는 고객님께서는 필요한 품목과 희망하시는 제품 정보를 알려주시면 재고 및 거래 가능 여부를 상담하실 수 있습니다.
+사진견적을 받으신 이후에는 제품의 상태가 달라지지 않도록 관리해 주시고, 추가적인 손상이나 기능 이상이 발생했다면 방문 전에 알려주시기 바랍니다.
 </p>
 
 <div class="message">
 
 <p>
-확인되지 않은 거래 조건을 먼저 약속하기보다는 고객님께 필요한 정보를 충분히 전달하고 서로 이해할 수 있는 거래를 지향하겠습니다.
+무조건적인 매입 약속보다는 정확한 제품 정보를 바탕으로 고객님께 필요한 상담을 안내하겠습니다.
 </p>
 
 </div>
+
+<p>
+고객님께서 거래 조건을 충분히 확인하고 결정하실 수 있도록 제품별 매입 가능 여부와 진행 절차를 안내하겠습니다.
+</p>
 
 </section>
 
 
 <section class="closing" id="commitment">
 
-<span class="label">11 / OUR COMMITMENT</span>
+<span class="label">12 / OUR COMMITMENT</span>
 
-<h2>고객님의 새로운 일상에<br>
-작은 보탬이 되겠습니다</h2>
+<h2>살림을 정리하는 오늘이<br>
+더 편안한 내일의 시작이 되기를</h2>
 
 <p>
-살아가다 보면 계획했던 일들이 뜻대로 풀리지 않을 때도 있고, 생각하지 못했던 지출로 인해 생활에 어려움을 느낄 때도 있습니다.
+살아가면서 새로운 것을 장만하는 기쁨만큼이나 익숙했던 물건을 정리해야 하는 아쉬운 순간도 찾아옵니다.
 </p>
 
 <p>
-열심히 일하고 아끼면서 하나씩 장만했던 살림을 정리해야 하는 순간에는 누구나 아쉬운 마음이 들기 마련입니다.
+처음 독립하면서 어렵게 마련했던 냉장고부터 가족들의 생활을 위해 하나씩 구입했던 세탁기와 건조기까지 가전제품에는 저마다의 사연이 담겨 있습니다.
 </p>
 
 <p>
-아직 사용할 수 있는 가전제품인데 버리기에는 아깝고, 직접 판매하려니 무거운 제품을 옮기는 일부터 낯선 사람과 거래하는 과정까지 여러 가지 걱정이 앞설 수 있습니다.
+몇 년 동안 열심히 일하며 모았던 돈으로 구입한 제품이기에 정리하는 과정에서도 조금이나마 그 가치를 인정받고 싶은 마음은 당연할 것입니다.
 </p>
 
 <p>
-가전제품 한 대를 정리하는 일이라도 고객님에게는 결코 가볍지 않은 결정일 수 있다는 것을 잊지 않겠습니다.
+요즘처럼 생활비 부담이 커지고 경제적인 여유를 갖기 어려운 시기에는 작은 지출 하나에도 여러 번 고민하게 됩니다.
 </p>
 
 <p>
-통합중고가전센터를 찾아주시는 모든 분께 무조건적인 거래를 권하기보다는 현재 상황에 필요한 정보를 전달하고 고객님께서 충분히 고민한 뒤 결정하실 수 있도록 상담하겠습니다.
+새로운 가전제품을 마련하는 비용도 부담스럽지만 기존 제품을 정리하는 과정에서 또 다른 비용이 발생한다면 고객님의 마음은 더욱 무거워질 수 있습니다.
 </p>
 
 <p>
-이사를 준비하시는 분들에게는 새로운 보금자리에서의 행복을, 신제품 교체를 준비하시는 분들에게는 더욱 편안한 일상을, 여러 가지 사정으로 살림을 정리하시는 분들에게는 앞으로 조금 더 나은 날들이 찾아오기를 진심으로 바랍니다.
+통합중고가전센터는 그러한 고객님들의 생활 속 고민을 생각하며 가정용 중고가전 매입과 가전제품 일괄정리 상담을 진행하고 있습니다.
+</p>
+
+<div class="message">
+
+<p>
+아직 남아 있는 가전제품의 가치를 확인하는 일이 고객님의 새로운 생활을 준비하는 데 작은 도움이 되기를 바랍니다.
+</p>
+
+</div>
+
+<p>
+고객님마다 정리해야 하는 사정도 다르고 앞으로 준비해야 하는 생활의 모습도 다를 것입니다.
 </p>
 
 <p>
-바쁘신 일상 속에서도 저희 홈페이지를 방문해 주시고 긴 글을 읽어주셔서 감사드립니다.
+누군가는 새로운 보금자리를 마련하기 위해, 누군가는 생활의 부담을 줄이기 위해, 또 누군가는 가족들의 새로운 출발을 준비하기 위해 가전제품을 정리하실 것입니다.
 </p>
 
 <p>
-고객님과 가족 모두 건강하시고 하루하루 평안한 일상이 이어지기를 기원합니다.
+어떠한 이유에서든 고객님께서 소중하게 사용해 오신 제품이라는 사실을 잊지 않고 매입 기준에 맞는 정확한 상담을 안내하겠습니다.
+</p>
+
+<p>
+바쁘신 가운데 통합중고가전센터 공식 홈페이지를 방문해 주시고 긴 글을 끝까지 읽어주신 모든 고객님께 진심으로 감사드립니다.
+</p>
+
+<p>
+지금 준비하고 계시는 새로운 계획들이 순조롭게 이루어지고 고객님과 가족분들의 가정에 건강과 행복이 함께하기를 기원합니다.
+</p>
+
+<p>
+오늘 하루도 수고 많으셨습니다. 내일은 오늘보다 조금 더 여유롭고 따뜻한 하루가 되시기를 바랍니다.
 </p>
 
 <p class="greeting">
 
-감사합니다.<br>
+진심으로 감사합니다.
+
+<br><br>
 
 통합중고가전센터 드림.
 
@@ -2070,7 +1995,9 @@ OFFICIAL SOCIAL MEDIA
 
 </div>
 
-<div class="sns-grid">
+
+<nav class="sns-grid"
+aria-label="통합중고가전센터 공식 SNS">
 
 
 <a class="sns"
@@ -2082,10 +2009,11 @@ aria-label="네이버 블로그 바로가기">
 <span class="sns-icon sns-blog"
 aria-hidden="true">
 
-<svg viewBox="0 0 32 32">
+<svg viewBox="0 0 48 48">
 
-<path fill="#ffffff"
-d="M6 5h7l6 11V5h7v22h-7l-6-11v11H6z"/>
+<path
+d="M10 10h9l10 15V10h9v28h-9L19 23v15h-9z"
+fill="#ffffff"/>
 
 </svg>
 
@@ -2105,13 +2033,23 @@ aria-label="네이버 클립 바로가기">
 <span class="sns-icon sns-clip"
 aria-hidden="true">
 
-<svg viewBox="0 0 32 32">
+<svg viewBox="0 0 48 48">
 
-<path fill="#ffffff"
-d="M12 4c-4 0-7 3-7 7v10c0 4 3 7 7 7h8c4 0 7-3 7-7v-4h-7v4h-8V11h8v4h7v-4c0-4-3-7-7-7z"/>
+<path
+d="M13 9c-3-2-6 0-6 4v22c0 4 3 6 6 4l26-14c3-2 3-5 0-7z"
+fill="#00D8A0"/>
 
-<path fill="#ffffff"
-d="M13 12l7 4-7 4z"/>
+<path
+d="M13 9c-3-2-6 0-6 4v13l17-10z"
+fill="#00E5D2"/>
+
+<path
+d="M7 26v9c0 4 3 6 6 4l14-8-12-9z"
+fill="#03C75A"/>
+
+<path
+d="M24 16l15 8-12 7-12-9z"
+fill="#00C9A7"/>
 
 </svg>
 
@@ -2136,12 +2074,22 @@ fill="none"
 stroke="#ffffff"
 stroke-width="2.5">
 
-<rect x="4" y="4"
-width="24" height="24" rx="7"/>
+<rect
+x="4"
+y="4"
+width="24"
+height="24"
+rx="8"/>
 
-<circle cx="16" cy="16" r="6"/>
+<circle
+cx="16"
+cy="16"
+r="6"/>
 
-<circle cx="23" cy="9" r="1.4"
+<circle
+cx="23"
+cy="9"
+r="1.5"
 fill="#ffffff"
 stroke="none"/>
 
@@ -2165,12 +2113,16 @@ aria-hidden="true">
 
 <svg viewBox="0 0 32 32">
 
-<rect x="2" y="6"
-width="28" height="20"
+<rect
+x="2"
+y="6"
+width="28"
+height="20"
 rx="6"
 fill="#ffffff"/>
 
-<path d="M13 11l9 5-9 5z"
+<path
+d="M13 11l9 5-9 5z"
 fill="#ff0033"/>
 
 </svg>
@@ -2181,14 +2133,18 @@ fill="#ff0033"/>
 
 </a>
 
-</div>
+</nav>
 
 
 <div class="footer-brand">
 
-<strong>통합중고가전센터</strong>
+<strong>
+통합중고가전센터
+</strong>
 
-<small>EVER KOREA</small>
+<small>
+EVER KOREA
+</small>
 
 </div>
 
@@ -2200,10 +2156,16 @@ fill="#ff0033"/>
 </p>
 
 <p>
-상담전화 :
-<a href="tel:01088775951">
+
+대표전화 :
+
+<a href="tel:01088775951"
+aria-label="통합중고가전센터 대표전화 연결">
+
 010-8877-5951
+
 </a>
+
 </p>
 
 <p>
@@ -2211,10 +2173,15 @@ fill="#ff0033"/>
 </p>
 
 <p>
+
 이메일 :
+
 <a href="mailto:kimsuyoung0118@naver.com">
+
 kimsuyoung0118@naver.com
+
 </a>
+
 </p>
 
 </div>
@@ -2222,7 +2189,7 @@ kimsuyoung0118@naver.com
 
 <div class="footnote">
 
-메인 사진은 가전제품 매입 서비스의 이해를 돕기 위해 제작한 예시 이미지이며 실제 사업장 사진이 아닙니다.
+메인 사진은 가전제품 매입 서비스의 이해를 돕기 위해 제작한 연출 이미지이며 실제 사업장 사진이 아닙니다.
 
 </div>
 
